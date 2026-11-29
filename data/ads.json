@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T17:42:27.502Z",
+  "generated_at": "2026-11-29T20:55:48.283Z",
   "projects": [
     {
       "account_id": "act_1579613729153862",
@@ -3777,8 +3777,8 @@
           "date": "2026-11-28",
           "campaign_id": "120235443190020027",
           "campaign_name": "БФ Ліди 24.11 мега",
-          "spend": 48.46,
-          "impressions": 9917,
+          "spend": 48.47,
+          "impressions": 9918,
           "clicks": 176,
           "leads": 5
         },
@@ -3795,8 +3795,8 @@
           "date": "2026-11-28",
           "campaign_id": "120249668109230027",
           "campaign_name": "БФ 1 27.11",
-          "spend": 28.01,
-          "impressions": 1909,
+          "spend": 28.03,
+          "impressions": 1910,
           "clicks": 55,
           "leads": 0
         },
@@ -3822,8 +3822,8 @@
           "date": "2026-11-28",
           "campaign_id": "120249668455800027",
           "campaign_name": "БФ 4 27.11",
-          "spend": 25.45,
-          "impressions": 3048,
+          "spend": 25.5,
+          "impressions": 3050,
           "clicks": 37,
           "leads": 1
         },
@@ -4814,7 +4814,7 @@
         {
           "date": "2026-09-08",
           "campaign_id": "120246318509580292",
-          "campaign_name": "Вакансія СЕРВІСАНТ КИЇ�� 12.08 – копія – копія",
+          "campaign_name": "Вакансія СЕРВІСАНТ КИЇВ 12.08 – копія – копія",
           "spend": 8.87,
           "impressions": 1709,
           "clicks": 30,
@@ -4949,7 +4949,7 @@
         {
           "date": "2026-09-13",
           "campaign_id": "120246318509580292",
-          "campaign_name": "Ва��ансія СЕРВІСАНТ КИЇВ 12.08 – копія – копія",
+          "campaign_name": "Вакансія СЕРВІСАНТ КИЇВ 12.08 – копія – копія",
           "spend": 10.57,
           "impressions": 1265,
           "clicks": 17,
@@ -5345,7 +5345,7 @@
         {
           "date": "2026-10-19",
           "campaign_id": "120247250663800292",
-          "campaign_name": "ТГ канал хвац",
+          "campaign_name": "ТГ кан��л хвац",
           "spend": 6.66,
           "impressions": 2492,
           "clicks": 56,
@@ -5525,7 +5525,7 @@
         {
           "date": "2026-11-06",
           "campaign_id": "120247250663800292",
-          "campaign_name": "ТГ канал хвац",
+          "campaign_name": "ТГ к��нал хвац",
           "spend": 6.02,
           "impressions": 2455,
           "clicks": 52,
@@ -5930,7 +5930,7 @@
         {
           "date": "2026-09-04",
           "campaign_id": "120250630086770749",
-          "campaign_name": "ТН ЛІДИ 14.08 – коп��я",
+          "campaign_name": "ТН ЛІДИ 14.08 – копія",
           "spend": 9.79,
           "impressions": 2537,
           "clicks": 43,
@@ -6641,7 +6641,7 @@
         {
           "date": "2026-10-21",
           "campaign_id": "120250995433840749",
-          "campaign_name": "БРИГАДИ ко��ткати 14.09",
+          "campaign_name": "БРИГАДИ конткати 14.09",
           "spend": 2.41,
           "impressions": 612,
           "clicks": 6,
@@ -7101,8 +7101,8 @@
           "date": "2026-11-28",
           "campaign_id": "120251996476260749",
           "campaign_name": "ЛІДИ ТН Форма Максим питань",
-          "spend": 11.86,
-          "impressions": 2655,
+          "spend": 11.87,
+          "impressions": 2657,
           "clicks": 63,
           "leads": 7
         },
