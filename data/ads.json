@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T20:55:48.283Z",
+  "generated_at": "2026-11-29T21:52:52.638Z",
   "projects": [
     {
       "account_id": "act_1579613729153862",
@@ -3778,7 +3778,7 @@
           "campaign_id": "120235443190020027",
           "campaign_name": "БФ Ліди 24.11 мега",
           "spend": 48.47,
-          "impressions": 9918,
+          "impressions": 9919,
           "clicks": 176,
           "leads": 5
         },
@@ -3787,7 +3787,7 @@
           "campaign_id": "120249564308440027",
           "campaign_name": "БФ Ліди 20.11 мега",
           "spend": 39.86,
-          "impressions": 9653,
+          "impressions": 9654,
           "clicks": 183,
           "leads": 5
         },
@@ -3841,7 +3841,7 @@
           "campaign_id": "120249669294720027",
           "campaign_name": "БФ 9 27.11",
           "spend": 45.78,
-          "impressions": 4420,
+          "impressions": 4421,
           "clicks": 104,
           "leads": 0
         },
@@ -3849,8 +3849,8 @@
           "date": "2026-11-28",
           "campaign_id": "120249669371030027",
           "campaign_name": "БФ 10 27.11",
-          "spend": 27.29,
-          "impressions": 3563,
+          "spend": 27.3,
+          "impressions": 3564,
           "clicks": 44,
           "leads": 2
         },
@@ -5930,7 +5930,7 @@
         {
           "date": "2026-09-04",
           "campaign_id": "120250630086770749",
-          "campaign_name": "ТН ЛІДИ 14.08 – копія",
+          "campaign_name": "ТН ЛІДИ 14.08 – ко��ія",
           "spend": 9.79,
           "impressions": 2537,
           "clicks": 43,
@@ -7046,7 +7046,7 @@
         {
           "date": "2026-11-26",
           "campaign_id": "120251996476260749",
-          "campaign_name": "ЛІДИ ТН Форма Максим питань",
+          "campaign_name": "ЛІДИ ТН Форма Ма��сим питань",
           "spend": 7.97,
           "impressions": 3290,
           "clicks": 33,
@@ -10616,7 +10616,7 @@
           "campaign_id": "120245836336330392",
           "campaign_name": "Kurs 2 Klima new",
           "spend": 118.46,
-          "impressions": 3623,
+          "impressions": 3624,
           "clicks": 75,
           "leads": 6
         }
