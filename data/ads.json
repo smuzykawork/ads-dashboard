@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T03:17:28.398Z",
+  "generated_at": "2026-11-29T03:52:32.337Z",
   "projects": [
     {
       "account_id": "act_1579613729153862",
@@ -3778,7 +3778,7 @@
           "campaign_id": "120235443190020027",
           "campaign_name": "БФ Ліди 24.11 мега",
           "spend": 47.84,
-          "impressions": 9865,
+          "impressions": 9866,
           "clicks": 174,
           "leads": 5
         },
@@ -3786,8 +3786,8 @@
           "date": "2026-11-28",
           "campaign_id": "120249564308440027",
           "campaign_name": "БФ Ліди 20.11 мега",
-          "spend": 39.76,
-          "impressions": 9586,
+          "spend": 39.77,
+          "impressions": 9587,
           "clicks": 183,
           "leads": 5
         },
@@ -3822,8 +3822,8 @@
           "date": "2026-11-28",
           "campaign_id": "120249668455800027",
           "campaign_name": "БФ 4 27.11",
-          "spend": 25.4,
-          "impressions": 3039,
+          "spend": 25.41,
+          "impressions": 3040,
           "clicks": 37,
           "leads": 1
         },
@@ -4706,7 +4706,7 @@
         {
           "date": "2026-09-04",
           "campaign_id": "120246318509580292",
-          "campaign_name": "Вакансія СЕРВІСАНТ КИЇВ 12.08 – копія – копія",
+          "campaign_name": "Вакансія СЕРВІСАНТ КИЇВ 12.08 – ко��ія – копія",
           "spend": 8.11,
           "impressions": 1539,
           "clicks": 38,
@@ -5057,7 +5057,7 @@
         {
           "date": "2026-09-17",
           "campaign_id": "120246318509580292",
-          "campaign_name": "Вакансія СЕРВІСАНТ КИЇВ 12.08 – копія – копія",
+          "campaign_name": "Вакансія СЕРВІСАНТ КИЇВ 12.08 – к��пія – копія",
           "spend": 5.84,
           "impressions": 832,
           "clicks": 12,
@@ -6119,7 +6119,7 @@
         {
           "date": "2026-09-18",
           "campaign_id": "120250995433840749",
-          "campaign_name": "БРИГАДИ конткати 14.09",
+          "campaign_name": "БРИГАДИ контк��ти 14.09",
           "spend": 42.51,
           "impressions": 11404,
           "clicks": 177,
@@ -6551,7 +6551,7 @@
         {
           "date": "2026-10-16",
           "campaign_id": "120251473614430749",
-          "campaign_name": "��Н ЛІДИ 14.09 1",
+          "campaign_name": "ТН ЛІДИ 14.09 1",
           "spend": 10.36,
           "impressions": 1935,
           "clicks": 37,
@@ -7102,7 +7102,7 @@
           "campaign_id": "120251996476260749",
           "campaign_name": "ЛІДИ ТН Форма Максим питань",
           "spend": 11.82,
-          "impressions": 2634,
+          "impressions": 2637,
           "clicks": 62,
           "leads": 7
         },
