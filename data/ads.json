@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T03:52:32.337Z",
+  "generated_at": "2026-11-29T08:39:14.624Z",
   "projects": [
     {
       "account_id": "act_1579613729153862",
@@ -3660,8 +3660,8 @@
           "date": "2026-11-27",
           "campaign_id": "120249564308440027",
           "campaign_name": "БФ Ліди 20.11 мега",
-          "spend": 31.19,
-          "impressions": 8859,
+          "spend": 31.2,
+          "impressions": 8861,
           "clicks": 108,
           "leads": 8
         },
@@ -3705,8 +3705,8 @@
           "date": "2026-11-27",
           "campaign_id": "120249668306150027",
           "campaign_name": "БФ 2 27.11",
-          "spend": 16.51,
-          "impressions": 1338,
+          "spend": 16.61,
+          "impressions": 1339,
           "clicks": 25,
           "leads": 1
         },
@@ -3768,8 +3768,8 @@
           "date": "2026-11-28",
           "campaign_id": "120235312361270027",
           "campaign_name": "БФ Ліди 21.11",
-          "spend": 20.4,
-          "impressions": 2354,
+          "spend": 20.42,
+          "impressions": 2358,
           "clicks": 35,
           "leads": 0
         },
@@ -3777,17 +3777,17 @@
           "date": "2026-11-28",
           "campaign_id": "120235443190020027",
           "campaign_name": "БФ Ліди 24.11 мега",
-          "spend": 47.84,
-          "impressions": 9866,
-          "clicks": 174,
+          "spend": 48.36,
+          "impressions": 9897,
+          "clicks": 175,
           "leads": 5
         },
         {
           "date": "2026-11-28",
           "campaign_id": "120249564308440027",
           "campaign_name": "БФ Ліди 20.11 мега",
-          "spend": 39.77,
-          "impressions": 9587,
+          "spend": 39.81,
+          "impressions": 9641,
           "clicks": 183,
           "leads": 5
         },
@@ -3795,9 +3795,9 @@
           "date": "2026-11-28",
           "campaign_id": "120249668109230027",
           "campaign_name": "БФ 1 27.11",
-          "spend": 27.85,
-          "impressions": 1904,
-          "clicks": 54,
+          "spend": 28.01,
+          "impressions": 1907,
+          "clicks": 55,
           "leads": 0
         },
         {
@@ -3813,8 +3813,8 @@
           "date": "2026-11-28",
           "campaign_id": "120249668406350027",
           "campaign_name": "БФ 3 27.11",
-          "spend": 42.75,
-          "impressions": 2671,
+          "spend": 42.79,
+          "impressions": 2675,
           "clicks": 69,
           "leads": 1
         },
@@ -3822,8 +3822,8 @@
           "date": "2026-11-28",
           "campaign_id": "120249668455800027",
           "campaign_name": "БФ 4 27.11",
-          "spend": 25.41,
-          "impressions": 3040,
+          "spend": 25.43,
+          "impressions": 3045,
           "clicks": 37,
           "leads": 1
         },
@@ -3831,8 +3831,8 @@
           "date": "2026-11-28",
           "campaign_id": "120249669231650027",
           "campaign_name": "БФ 8 27.11",
-          "spend": 5.84,
-          "impressions": 879,
+          "spend": 5.85,
+          "impressions": 881,
           "clicks": 13,
           "leads": 1
         },
@@ -3840,8 +3840,8 @@
           "date": "2026-11-28",
           "campaign_id": "120249669294720027",
           "campaign_name": "БФ 9 27.11",
-          "spend": 45.74,
-          "impressions": 4409,
+          "spend": 45.75,
+          "impressions": 4413,
           "clicks": 104,
           "leads": 0
         },
@@ -3850,7 +3850,7 @@
           "campaign_id": "120249669371030027",
           "campaign_name": "БФ 10 27.11",
           "spend": 27.28,
-          "impressions": 3553,
+          "impressions": 3561,
           "clicks": 44,
           "leads": 2
         },
@@ -3858,8 +3858,8 @@
           "date": "2026-11-28",
           "campaign_id": "120249676318690027",
           "campaign_name": "БФ 11 27.11",
-          "spend": 35.28,
-          "impressions": 4187,
+          "spend": 35.3,
+          "impressions": 4197,
           "clicks": 64,
           "leads": 1
         }
@@ -4634,7 +4634,7 @@
         {
           "date": "2026-09-01",
           "campaign_id": "120246318688090292",
-          "campaign_name": "Дилер Контакти 24.08",
+          "campaign_name": "Дилер Контакт�� 24.08",
           "spend": 5.82,
           "impressions": 909,
           "clicks": 6,
@@ -4706,7 +4706,7 @@
         {
           "date": "2026-09-04",
           "campaign_id": "120246318509580292",
-          "campaign_name": "Вакансія СЕРВІСАНТ КИЇВ 12.08 – ко��ія – копія",
+          "campaign_name": "Вакансія СЕРВІСАНТ КИЇВ 12.08 – копія – копія",
           "spend": 8.11,
           "impressions": 1539,
           "clicks": 38,
@@ -5057,7 +5057,7 @@
         {
           "date": "2026-09-17",
           "campaign_id": "120246318509580292",
-          "campaign_name": "Вакансія СЕРВІСАНТ КИЇВ 12.08 – к��пія – копія",
+          "campaign_name": "Вакансія СЕРВІСАНТ КИЇВ 12.08 – копія – копія",
           "spend": 5.84,
           "impressions": 832,
           "clicks": 12,
@@ -5734,7 +5734,7 @@
           "campaign_id": "120247250663800292",
           "campaign_name": "ТГ канал хвац",
           "spend": 6.63,
-          "impressions": 1527,
+          "impressions": 1531,
           "clicks": 35,
           "leads": 1
         }
@@ -6020,7 +6020,7 @@
         {
           "date": "2026-09-13",
           "campaign_id": "120250980663130749",
-          "campaign_name": "БРИГАДИ конткати",
+          "campaign_name": "БРИГАДИ кон��кати",
           "spend": 8.51,
           "impressions": 1391,
           "clicks": 24,
@@ -6119,7 +6119,7 @@
         {
           "date": "2026-09-18",
           "campaign_id": "120250995433840749",
-          "campaign_name": "БРИГАДИ контк��ти 14.09",
+          "campaign_name": "БРИГАДИ конткати 14.09",
           "spend": 42.51,
           "impressions": 11404,
           "clicks": 177,
@@ -7101,9 +7101,9 @@
           "date": "2026-11-28",
           "campaign_id": "120251996476260749",
           "campaign_name": "ЛІДИ ТН Форма Максим питань",
-          "spend": 11.82,
-          "impressions": 2637,
-          "clicks": 62,
+          "spend": 11.85,
+          "impressions": 2649,
+          "clicks": 63,
           "leads": 7
         },
         {
@@ -7111,7 +7111,7 @@
           "campaign_id": "120252047170900749",
           "campaign_name": "ЛІДИ ТН Форма макс питань КУРОРТИ",
           "spend": 3.61,
-          "impressions": 1499,
+          "impressions": 1506,
           "clicks": 12,
           "leads": 1
         }
@@ -10615,8 +10615,8 @@
           "date": "2026-11-28",
           "campaign_id": "120245836336330392",
           "campaign_name": "Kurs 2 Klima new",
-          "spend": 118.44,
-          "impressions": 3612,
+          "spend": 118.45,
+          "impressions": 3616,
           "clicks": 75,
           "leads": 6
         }
