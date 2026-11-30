@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T14:30:05.332Z",
+  "generated_at": "2026-11-30T15:56:40.064Z",
   "projects": [
     {
       "account_id": "act_1579613729153862",
@@ -3750,9 +3750,9 @@
           "date": "2026-11-28",
           "campaign_id": "120235443190020027",
           "campaign_name": "БФ Ліди 24.11 мега",
-          "spend": 48.47,
-          "impressions": 9919,
-          "clicks": 176,
+          "spend": 48.48,
+          "impressions": 9920,
+          "clicks": 177,
           "leads": 5
         },
         {
@@ -3858,8 +3858,8 @@
           "date": "2026-11-29",
           "campaign_id": "120249564308440027",
           "campaign_name": "БФ Ліди 20.11 мега",
-          "spend": 49.6,
-          "impressions": 13740,
+          "spend": 49.64,
+          "impressions": 13745,
           "clicks": 190,
           "leads": 4
         },
@@ -3885,8 +3885,8 @@
           "date": "2026-11-29",
           "campaign_id": "120249669294720027",
           "campaign_name": "БФ 9 27.11",
-          "spend": 37.05,
-          "impressions": 3272,
+          "spend": 37.06,
+          "impressions": 3274,
           "clicks": 59,
           "leads": 3
         },
@@ -3895,7 +3895,7 @@
           "campaign_id": "120249669371030027",
           "campaign_name": "БФ 10 27.11",
           "spend": 18.58,
-          "impressions": 2231,
+          "impressions": 2232,
           "clicks": 37,
           "leads": 1
         },
@@ -5102,7 +5102,7 @@
         {
           "date": "2026-09-19",
           "campaign_id": "120246711269350292",
-          "campaign_name": "хаер т�� ж 14.09",
+          "campaign_name": "хаер тн ж 14.09",
           "spend": 4.07,
           "impressions": 1130,
           "clicks": 20,
@@ -6272,7 +6272,7 @@
         {
           "date": "2026-09-25",
           "campaign_id": "120251126564730749",
-          "campaign_name": "Вебінар курс майконд 30.09",
+          "campaign_name": "Веб��нар курс майконд 30.09",
           "spend": 22.73,
           "impressions": 6483,
           "clicks": 90,
@@ -10624,8 +10624,8 @@
           "date": "2026-11-29",
           "campaign_id": "120245836336330392",
           "campaign_name": "Kurs 2 Klima new",
-          "spend": 124.79,
-          "impressions": 4751,
+          "spend": 124.8,
+          "impressions": 4753,
           "clicks": 80,
           "leads": 2
         }
