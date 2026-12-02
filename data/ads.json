@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T00:24:26.277Z",
+  "generated_at": "2026-12-02T04:49:09.016Z",
   "projects": [
     {
       "account_id": "act_1579613729153862",
@@ -4652,7 +4652,7 @@
         {
           "date": "2026-09-03",
           "campaign_id": "120246318688090292",
-          "campaign_name": "Дилер Контакти 24.08",
+          "campaign_name": "Д��лер Контакти 24.08",
           "spend": 5.17,
           "impressions": 692,
           "clicks": 6,
@@ -4805,7 +4805,7 @@
         {
           "date": "2026-09-09",
           "campaign_id": "120246318509580292",
-          "campaign_name": "Вакансія СЕРВІСАНТ КИЇВ 12.08 – копія – копія",
+          "campaign_name": "Вакансія СЕРВІС��НТ КИЇВ 12.08 – копія – копія",
           "spend": 7.46,
           "impressions": 1550,
           "clicks": 18,
@@ -4823,7 +4823,7 @@
         {
           "date": "2026-09-10",
           "campaign_id": "120245542298330292",
-          "campaign_name": "хаер тн ж",
+          "campaign_name": "хаер т�� ж",
           "spend": 6.63,
           "impressions": 1076,
           "clicks": 19,
@@ -5399,7 +5399,7 @@
         {
           "date": "2026-10-27",
           "campaign_id": "120247250663800292",
-          "campaign_name": "ТГ канал х��ац",
+          "campaign_name": "ТГ канал хвац",
           "spend": 7.71,
           "impressions": 3228,
           "clicks": 43,
@@ -5724,8 +5724,8 @@
           "date": "2026-12-01",
           "campaign_id": "120247250663800292",
           "campaign_name": "ТГ канал хвац",
-          "spend": 7.1,
-          "impressions": 2225,
+          "spend": 7.13,
+          "impressions": 2233,
           "clicks": 29,
           "leads": 4
         }
@@ -7120,7 +7120,7 @@
           "campaign_id": "120251996476260749",
           "campaign_name": "ЛІДИ ТН Форма Максим питань",
           "spend": 3.87,
-          "impressions": 1505,
+          "impressions": 1506,
           "clicks": 38,
           "leads": 2
         },
@@ -7128,8 +7128,8 @@
           "date": "2026-12-01",
           "campaign_id": "120252127072250749",
           "campaign_name": "менеджер з продажів",
-          "spend": 8.53,
-          "impressions": 2545,
+          "spend": 8.55,
+          "impressions": 2554,
           "clicks": 113,
           "leads": 6
         }
@@ -10579,8 +10579,8 @@
           "date": "2026-12-01",
           "campaign_id": "120245836336330392",
           "campaign_name": "Kurs 2 Klima new",
-          "spend": 107.95,
-          "impressions": 6238,
+          "spend": 108.16,
+          "impressions": 6260,
           "clicks": 116,
           "leads": 2
         }
