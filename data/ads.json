@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T04:49:09.016Z",
+  "generated_at": "2026-12-02T08:51:06.845Z",
   "projects": [
     {
       "account_id": "act_1579613729153862",
@@ -5057,7 +5057,7 @@
         {
           "date": "2026-09-19",
           "campaign_id": "120246711269350292",
-          "campaign_name": "хаер тн ж 14.09",
+          "campaign_name": "хаер тн �� 14.09",
           "spend": 4.07,
           "impressions": 1130,
           "clicks": 20,
@@ -5687,7 +5687,7 @@
         {
           "date": "2026-11-27",
           "campaign_id": "120247250663800292",
-          "campaign_name": "ТГ канал хвац",
+          "campaign_name": "ТГ канал хв��ц",
           "spend": 6.17,
           "impressions": 1592,
           "clicks": 19,
@@ -5724,8 +5724,8 @@
           "date": "2026-12-01",
           "campaign_id": "120247250663800292",
           "campaign_name": "ТГ канал хвац",
-          "spend": 7.13,
-          "impressions": 2233,
+          "spend": 7.14,
+          "impressions": 2249,
           "clicks": 29,
           "leads": 4
         }
@@ -6056,7 +6056,7 @@
         {
           "date": "2026-09-16",
           "campaign_id": "120250995561940749",
-          "campaign_name": "ТН ЛІДИ 14.09",
+          "campaign_name": "ТН ��ІДИ 14.09",
           "spend": 7.54,
           "impressions": 1756,
           "clicks": 22,
@@ -7119,8 +7119,8 @@
           "date": "2026-12-01",
           "campaign_id": "120251996476260749",
           "campaign_name": "ЛІДИ ТН Форма Максим питань",
-          "spend": 3.87,
-          "impressions": 1506,
+          "spend": 3.88,
+          "impressions": 1511,
           "clicks": 38,
           "leads": 2
         },
@@ -7128,8 +7128,8 @@
           "date": "2026-12-01",
           "campaign_id": "120252127072250749",
           "campaign_name": "менеджер з продажів",
-          "spend": 8.55,
-          "impressions": 2554,
+          "spend": 8.58,
+          "impressions": 2573,
           "clicks": 113,
           "leads": 6
         }
@@ -10579,8 +10579,8 @@
           "date": "2026-12-01",
           "campaign_id": "120245836336330392",
           "campaign_name": "Kurs 2 Klima new",
-          "spend": 108.16,
-          "impressions": 6260,
+          "spend": 108.73,
+          "impressions": 6306,
           "clicks": 116,
           "leads": 2
         }
