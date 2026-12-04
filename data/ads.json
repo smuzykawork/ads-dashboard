@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T15:11:41.542Z",
+  "generated_at": "2026-12-04T16:54:12.652Z",
   "projects": [
     {
       "account_id": "act_1579613729153862",
@@ -5507,7 +5507,7 @@
         {
           "date": "2026-11-21",
           "campaign_id": "120247250663800292",
-          "campaign_name": "ТГ канал хвац",
+          "campaign_name": "ТГ кан��л хвац",
           "spend": 6.15,
           "impressions": 1523,
           "clicks": 21,
@@ -6881,7 +6881,7 @@
         {
           "date": "2026-11-25",
           "campaign_id": "120252047170900749",
-          "campaign_name": "ЛІДИ ТН Форма макс питань КУРОРТИ",
+          "campaign_name": "Л��ДИ ТН Форма макс питань КУРОРТИ",
           "spend": 2.92,
           "impressions": 1486,
           "clicks": 6,
@@ -7026,8 +7026,8 @@
           "date": "2026-12-03",
           "campaign_id": "120251996476260749",
           "campaign_name": "ЛІДИ ТН Форма Максим питань",
-          "spend": 3.58,
-          "impressions": 1479,
+          "spend": 3.59,
+          "impressions": 1480,
           "clicks": 45,
           "leads": 5
         },
