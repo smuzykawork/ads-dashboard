@@ -1,11 +1,17 @@
 {
-  "generated_at": "2026-12-04T11:16:59.825Z",
+  "generated_at": "2026-12-04T15:11:41.542Z",
   "projects": [
     {
       "account_id": "act_1579613729153862",
       "name": "Academy Aclima",
       "currency": "USD",
       "campaigns": [
+        {
+          "id": "120249784349800027",
+          "name": "ОН Теплові насоси 04.12",
+          "status": "ACTIVE",
+          "objective": "OUTCOME_LEADS"
+        },
         {
           "id": "120249676318690027",
           "name": "БФ 11 27.11",
@@ -1197,12 +1203,6 @@
         {
           "id": "120213269413010027",
           "name": "LH|Офлайн курс \"Сервісний інженер\"",
-          "status": "PAUSED",
-          "objective": "OUTCOME_LEADS"
-        },
-        {
-          "id": "120213262505260027",
-          "name": "LH|Ліди на сайті|Онлайн курсʼRemarketing",
           "status": "PAUSED",
           "objective": "OUTCOME_LEADS"
         }
@@ -4967,7 +4967,7 @@
         {
           "date": "2026-09-23",
           "campaign_id": "120246888745410292",
-          "campaign_name": "Менеджер з прод��жу ТН",
+          "campaign_name": "Менеджер з продажу ТН",
           "spend": 3.74,
           "impressions": 435,
           "clicks": 9,
@@ -6845,7 +6845,7 @@
         {
           "date": "2026-11-23",
           "campaign_id": "120252047170900749",
-          "campaign_name": "ЛІДИ ТН Форма макс питань КУ��ОРТИ",
+          "campaign_name": "ЛІДИ ТН Форма макс питань КУРОРТИ",
           "spend": 7.55,
           "impressions": 3789,
           "clicks": 41,
@@ -7027,7 +7027,7 @@
           "campaign_id": "120251996476260749",
           "campaign_name": "ЛІДИ ТН Форма Максим питань",
           "spend": 3.58,
-          "impressions": 1476,
+          "impressions": 1479,
           "clicks": 45,
           "leads": 5
         },
@@ -10450,8 +10450,8 @@
           "date": "2026-12-03",
           "campaign_id": "120245836336330392",
           "campaign_name": "Kurs 2 Klima new",
-          "spend": 83.27,
-          "impressions": 4144,
+          "spend": 83.28,
+          "impressions": 4145,
           "clicks": 72,
           "leads": 0
         }
