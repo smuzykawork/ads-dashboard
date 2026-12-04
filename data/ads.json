@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T06:13:55.265Z",
+  "generated_at": "2026-12-04T07:48:59.397Z",
   "projects": [
     {
       "account_id": "act_1579613729153862",
@@ -5616,8 +5616,8 @@
           "date": "2026-12-03",
           "campaign_id": "120247250663800292",
           "campaign_name": "ТГ канал хвац",
-          "spend": 5.74,
-          "impressions": 2003,
+          "spend": 5.75,
+          "impressions": 2013,
           "clicks": 38,
           "leads": 7
         }
@@ -5795,7 +5795,7 @@
         {
           "date": "2026-09-07",
           "campaign_id": "120250630086770749",
-          "campaign_name": "��Н ЛІДИ 14.08 – копія",
+          "campaign_name": "ТН ЛІДИ 14.08 – копія",
           "spend": 9.6,
           "impressions": 2394,
           "clicks": 49,
@@ -7021,7 +7021,7 @@
           "campaign_id": "120251996476260749",
           "campaign_name": "ЛІДИ ТН Форма Максим питань",
           "spend": 3.57,
-          "impressions": 1471,
+          "impressions": 1474,
           "clicks": 44,
           "leads": 5
         },
@@ -7030,7 +7030,7 @@
           "campaign_id": "120252127072250749",
           "campaign_name": "менеджер з продажів",
           "spend": 16.08,
-          "impressions": 3638,
+          "impressions": 3644,
           "clicks": 105,
           "leads": 2
         }
@@ -10444,8 +10444,8 @@
           "date": "2026-12-03",
           "campaign_id": "120245836336330392",
           "campaign_name": "Kurs 2 Klima new",
-          "spend": 83.16,
-          "impressions": 4130,
+          "spend": 83.23,
+          "impressions": 4136,
           "clicks": 72,
           "leads": 0
         }
