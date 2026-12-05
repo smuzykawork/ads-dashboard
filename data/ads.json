@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T14:36:42.725Z",
+  "generated_at": "2026-12-05T17:06:48.454Z",
   "projects": [
     {
       "account_id": "act_1579613729153862",
@@ -3822,8 +3822,8 @@
           "date": "2026-12-04",
           "campaign_id": "120249784349800027",
           "campaign_name": "ОН Теплові насоси 04.12",
-          "spend": 11.08,
-          "impressions": 3353,
+          "spend": 11.09,
+          "impressions": 3355,
           "clicks": 48,
           "leads": 2
         }
@@ -5111,7 +5111,7 @@
         {
           "date": "2026-10-18",
           "campaign_id": "120247250663800292",
-          "campaign_name": "ТГ канал хв��ц",
+          "campaign_name": "ТГ канал хвац",
           "spend": 7.96,
           "impressions": 2707,
           "clicks": 67,
@@ -5572,8 +5572,8 @@
           "campaign_id": "120247250663800292",
           "campaign_name": "ТГ канал хвац",
           "spend": 6.45,
-          "impressions": 1933,
-          "clicks": 30,
+          "impressions": 1935,
+          "clicks": 31,
           "leads": 5
         }
       ]
@@ -6647,7 +6647,7 @@
         {
           "date": "2026-11-13",
           "campaign_id": "120251913776780749",
-          "campaign_name": "БРИГАДИ анкета Сайт",
+          "campaign_name": "БРИГАДИ анкета ��айт",
           "spend": 4.57,
           "impressions": 1469,
           "clicks": 45,
@@ -6962,7 +6962,7 @@
         {
           "date": "2026-12-02",
           "campaign_id": "120252127072250749",
-          "campaign_name": "мене��жер з продажів",
+          "campaign_name": "менеджер з продажів",
           "spend": 21.28,
           "impressions": 5633,
           "clicks": 186,
@@ -6998,9 +6998,9 @@
         {
           "date": "2026-12-04",
           "campaign_id": "120252255876640749",
-          "campaign_name": "менеджер з продажів нові крео",
+          "campaign_name": "ме��еджер з продажів нові крео",
           "spend": 6.03,
-          "impressions": 1478,
+          "impressions": 1479,
           "clicks": 44,
           "leads": 1
         }
