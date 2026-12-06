@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T01:15:49.872Z",
+  "generated_at": "2026-12-06T03:24:01.899Z",
   "projects": [
     {
       "account_id": "act_1579613729153862",
@@ -3796,7 +3796,7 @@
           "campaign_id": "120249784349800027",
           "campaign_name": "ОН Теплові насоси 04.12",
           "spend": 18.82,
-          "impressions": 5455,
+          "impressions": 5458,
           "clicks": 77,
           "leads": 3
         }
@@ -5156,7 +5156,7 @@
         {
           "date": "2026-10-26",
           "campaign_id": "120247250663800292",
-          "campaign_name": "ТГ к��нал хвац",
+          "campaign_name": "ТГ канал хвац",
           "spend": 6.54,
           "impressions": 2508,
           "clicks": 50,
@@ -6936,8 +6936,8 @@
           "date": "2026-12-04",
           "campaign_id": "120252127072250749",
           "campaign_name": "менеджер з продажів",
-          "spend": 5.42,
-          "impressions": 1031,
+          "spend": 5.43,
+          "impressions": 1032,
           "clicks": 34,
           "leads": 0
         },
@@ -10343,7 +10343,7 @@
           "campaign_id": "120245836336330392",
           "campaign_name": "Kurs 2 Klima new",
           "spend": 78.86,
-          "impressions": 6182,
+          "impressions": 6185,
           "clicks": 104,
           "leads": 4
         }
