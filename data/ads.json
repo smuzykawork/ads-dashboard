@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T13:57:59.784Z",
+  "generated_at": "2026-12-07T21:45:42.943Z",
   "projects": [
     {
       "account_id": "act_1579613729153862",
@@ -3768,8 +3768,8 @@
           "date": "2026-12-06",
           "campaign_id": "120249784349800027",
           "campaign_name": "ОН Теплові насоси 04.12",
-          "spend": 12.52,
-          "impressions": 5251,
+          "spend": 12.55,
+          "impressions": 5255,
           "clicks": 66,
           "leads": 1
         }
@@ -4850,7 +4850,7 @@
         {
           "date": "2026-09-26",
           "campaign_id": "120246888745410292",
-          "campaign_name": "Менеджер з прод��жу ТН",
+          "campaign_name": "Менеджер з продажу ТН",
           "spend": 16.86,
           "impressions": 924,
           "clicks": 34,
@@ -5494,9 +5494,15 @@
       "currency": "USD",
       "campaigns": [
         {
+          "id": "120252302994730749",
+          "name": "менеджер з продажів нові крео перезапуск",
+          "status": "ACTIVE",
+          "objective": "OUTCOME_LEADS"
+        },
+        {
           "id": "120252255876640749",
           "name": "менеджер з продажів нові крео",
-          "status": "ACTIVE",
+          "status": "PAUSED",
           "objective": "OUTCOME_LEADS"
         },
         {
@@ -5801,7 +5807,7 @@
         {
           "date": "2026-09-18",
           "campaign_id": "120250995433840749",
-          "campaign_name": "БР��ГАДИ конткати 14.09",
+          "campaign_name": "БРИГАДИ конткати 14.09",
           "spend": 42.51,
           "impressions": 11404,
           "clicks": 177,
@@ -5855,7 +5861,7 @@
         {
           "date": "2026-09-20",
           "campaign_id": "120250995561940749",
-          "campaign_name": "ТН ЛІДИ 14.09",
+          "campaign_name": "Т�� ЛІДИ 14.09",
           "spend": 0.3,
           "impressions": 16,
           "clicks": 0,
@@ -5981,7 +5987,7 @@
         {
           "date": "2026-09-27",
           "campaign_id": "120251126564730749",
-          "campaign_name": "Вебінар курс ма��конд 30.09",
+          "campaign_name": "Вебінар курс майконд 30.09",
           "spend": 22.5,
           "impressions": 4625,
           "clicks": 64,
@@ -6377,7 +6383,7 @@
         {
           "date": "2026-10-27",
           "campaign_id": "120250995433840749",
-          "campaign_name": "БРИГАДИ к��нткати 14.09",
+          "campaign_name": "БРИГАДИ конткати 14.09",
           "spend": 4.64,
           "impressions": 991,
           "clicks": 9,
@@ -6503,7 +6509,7 @@
         {
           "date": "2026-11-06",
           "campaign_id": "120251760159240749",
-          "campaign_name": "ТН Майконд",
+          "campaign_name": "ТН Майко��д",
           "spend": 23.83,
           "impressions": 6728,
           "clicks": 112,
@@ -6909,8 +6915,8 @@
           "date": "2026-12-06",
           "campaign_id": "120252255876640749",
           "campaign_name": "менеджер з продажів нові крео",
-          "spend": 20.47,
-          "impressions": 5679,
+          "spend": 20.49,
+          "impressions": 5683,
           "clicks": 133,
           "leads": 1
         }
@@ -10288,8 +10294,8 @@
           "date": "2026-12-06",
           "campaign_id": "120245836336330392",
           "campaign_name": "Kurs 2 Klima new",
-          "spend": 109.25,
-          "impressions": 10244,
+          "spend": 109.29,
+          "impressions": 10249,
           "clicks": 169,
           "leads": 7
         }
