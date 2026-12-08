@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T15:45:50.715Z",
+  "generated_at": "2026-12-08T20:18:02.824Z",
   "projects": [
     {
       "account_id": "act_1579613729153862",
@@ -3732,8 +3732,8 @@
           "date": "2026-12-07",
           "campaign_id": "120249784349800027",
           "campaign_name": "ОН Теплові насоси 04.12",
-          "spend": 28.07,
-          "impressions": 11722,
+          "spend": 28.09,
+          "impressions": 11730,
           "clicks": 140,
           "leads": 4
         }
@@ -4490,7 +4490,7 @@
         {
           "date": "2026-09-10",
           "campaign_id": "120246318688090292",
-          "campaign_name": "Дилер Кон��акти 24.08",
+          "campaign_name": "Дилер Контакти 24.08",
           "spend": 4.85,
           "impressions": 753,
           "clicks": 10,
@@ -5428,7 +5428,7 @@
           "campaign_id": "120247250663800292",
           "campaign_name": "ТГ канал хвац",
           "spend": 7.77,
-          "impressions": 2774,
+          "impressions": 2777,
           "clicks": 47,
           "leads": 7
         }
@@ -5440,9 +5440,15 @@
       "currency": "USD",
       "campaigns": [
         {
+          "id": "120252331399320749",
+          "name": "менеджер з продажів нові крео перезапуск – копія",
+          "status": "ACTIVE",
+          "objective": "OUTCOME_LEADS"
+        },
+        {
           "id": "120252302994730749",
           "name": "менеджер з продажів нові крео перезапуск",
-          "status": "ACTIVE",
+          "status": "PAUSED",
           "objective": "OUTCOME_LEADS"
         },
         {
@@ -6437,7 +6443,7 @@
         {
           "date": "2026-11-05",
           "campaign_id": "120251775841440749",
-          "campaign_name": "ТН Майконд Форрма",
+          "campaign_name": "ТН Майконд Форр��а",
           "spend": 16.53,
           "impressions": 5594,
           "clicks": 89,
@@ -6554,7 +6560,7 @@
         {
           "date": "2026-11-19",
           "campaign_id": "120251984768110749",
-          "campaign_name": "ЛІДИ ТН КВІЗ основний",
+          "campaign_name": "ЛІДИ ТН КВІЗ основни��",
           "spend": 4.37,
           "impressions": 554,
           "clicks": 13,
@@ -6860,7 +6866,7 @@
         {
           "date": "2026-12-07",
           "campaign_id": "120252255876640749",
-          "campaign_name": "менеджер з п��одажів нові крео",
+          "campaign_name": "менеджер з продажів нові крео",
           "spend": 11.1,
           "impressions": 2227,
           "clicks": 53,
@@ -7747,7 +7753,7 @@
         {
           "id": "120253188106580392",
           "name": "f-gaz Anather",
-          "status": "PAUSED",
+          "status": "ACTIVE",
           "objective": "OUTCOME_LEADS"
         },
         {
@@ -10240,8 +10246,8 @@
           "date": "2026-12-07",
           "campaign_id": "120245836336330392",
           "campaign_name": "Kurs 2 Klima new",
-          "spend": 81.84,
-          "impressions": 8114,
+          "spend": 81.86,
+          "impressions": 8117,
           "clicks": 136,
           "leads": 2
         }
