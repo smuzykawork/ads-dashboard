@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T20:18:02.824Z",
+  "generated_at": "2026-12-08T20:53:21.559Z",
   "projects": [
     {
       "account_id": "act_1579613729153862",
@@ -4490,7 +4490,7 @@
         {
           "date": "2026-09-10",
           "campaign_id": "120246318688090292",
-          "campaign_name": "Дилер Контакти 24.08",
+          "campaign_name": "Дилер К��нтакти 24.08",
           "spend": 4.85,
           "impressions": 753,
           "clicks": 10,
@@ -6677,7 +6677,7 @@
         {
           "date": "2026-11-26",
           "campaign_id": "120251996476260749",
-          "campaign_name": "ЛІДИ ТН Форма Максим питань",
+          "campaign_name": "ЛІДИ ТН Форма Максим ��итань",
           "spend": 7.97,
           "impressions": 3290,
           "clicks": 33,
@@ -10246,8 +10246,8 @@
           "date": "2026-12-07",
           "campaign_id": "120245836336330392",
           "campaign_name": "Kurs 2 Klima new",
-          "spend": 81.86,
-          "impressions": 8117,
+          "spend": 81.87,
+          "impressions": 8118,
           "clicks": 136,
           "leads": 2
         }
