@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T09:26:11.966Z",
+  "generated_at": "2026-12-10T09:58:32.057Z",
   "projects": [
     {
       "account_id": "act_1579613729153862",
@@ -3679,7 +3679,7 @@
           "campaign_id": "120249784349800027",
           "campaign_name": "ОН Теплові насоси 04.12",
           "spend": 34.49,
-          "impressions": 13086,
+          "impressions": 13089,
           "clicks": 146,
           "leads": 4
         }
@@ -5156,7 +5156,7 @@
         {
           "date": "2026-11-19",
           "campaign_id": "120247250663800292",
-          "campaign_name": "ТГ канал х��ац",
+          "campaign_name": "ТГ канал хвац",
           "spend": 7.38,
           "impressions": 2134,
           "clicks": 41,
@@ -5543,7 +5543,7 @@
         {
           "date": "2026-09-13",
           "campaign_id": "120250980663130749",
-          "campaign_name": "��РИГАДИ конткати",
+          "campaign_name": "БРИГАДИ конткати",
           "spend": 8.51,
           "impressions": 1391,
           "clicks": 24,
@@ -6805,7 +6805,7 @@
           "campaign_id": "120251996476260749",
           "campaign_name": "ЛІДИ ТН Форма Максим питань",
           "spend": 6.59,
-          "impressions": 2347,
+          "impressions": 2349,
           "clicks": 50,
           "leads": 7
         },
@@ -10192,8 +10192,8 @@
           "date": "2026-12-09",
           "campaign_id": "120245836336330392",
           "campaign_name": "Kurs 2 Klima new",
-          "spend": 103.06,
-          "impressions": 8085,
+          "spend": 103.09,
+          "impressions": 8087,
           "clicks": 130,
           "leads": 4
         },
@@ -10201,8 +10201,8 @@
           "date": "2026-12-09",
           "campaign_id": "120253188106580392",
           "campaign_name": "f-gaz Anather",
-          "spend": 181.23,
-          "impressions": 6725,
+          "spend": 181.26,
+          "impressions": 6728,
           "clicks": 147,
           "leads": 5
         },
