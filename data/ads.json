@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T10:58:57.628Z",
+  "generated_at": "2026-12-12T11:30:29.404Z",
   "projects": [
     {
       "account_id": "act_1579613729153862",
@@ -3661,7 +3661,7 @@
           "campaign_id": "120249784349800027",
           "campaign_name": "ОН Теплові насоси 04.12",
           "spend": 34.35,
-          "impressions": 13393,
+          "impressions": 13395,
           "clicks": 167,
           "leads": 6
         },
@@ -3679,7 +3679,7 @@
           "campaign_id": "120249895836830027",
           "campaign_name": "ОН Теплові насоси 10.12",
           "spend": 12.94,
-          "impressions": 4128,
+          "impressions": 4130,
           "clicks": 83,
           "leads": 1
         }
@@ -5741,7 +5741,7 @@
         {
           "date": "2026-09-26",
           "campaign_id": "120250995433840749",
-          "campaign_name": "БРИГАДИ конткати 14.09",
+          "campaign_name": "БР��ГАДИ конткати 14.09",
           "spend": 20.3,
           "impressions": 4494,
           "clicks": 68,
@@ -6398,7 +6398,7 @@
         {
           "date": "2026-11-19",
           "campaign_id": "120251984768110749",
-          "campaign_name": "ЛІДИ ТН КВІ�� основний",
+          "campaign_name": "ЛІДИ ТН КВІЗ основний",
           "spend": 4.37,
           "impressions": 554,
           "clicks": 13,
@@ -6416,7 +6416,7 @@
         {
           "date": "2026-11-20",
           "campaign_id": "120251996476260749",
-          "campaign_name": "ЛІДИ ТН Форма Максим питань",
+          "campaign_name": "ЛІДИ ��Н Форма Максим питань",
           "spend": 9.2,
           "impressions": 3893,
           "clicks": 100,
@@ -6795,8 +6795,8 @@
           "date": "2026-12-11",
           "campaign_id": "120251996476260749",
           "campaign_name": "ЛІДИ ТН Форма Максим питань",
-          "spend": 6.88,
-          "impressions": 2836,
+          "spend": 6.89,
+          "impressions": 2838,
           "clicks": 63,
           "leads": 3
         },
@@ -10174,8 +10174,8 @@
           "date": "2026-12-11",
           "campaign_id": "120245836336330392",
           "campaign_name": "Kurs 2 Klima new",
-          "spend": 95.34,
-          "impressions": 6849,
+          "spend": 95.35,
+          "impressions": 6850,
           "clicks": 123,
           "leads": 3
         },
@@ -10183,8 +10183,8 @@
           "date": "2026-12-11",
           "campaign_id": "120253188106580392",
           "campaign_name": "f-gaz Anather",
-          "spend": 194.82,
-          "impressions": 6339,
+          "spend": 194.86,
+          "impressions": 6341,
           "clicks": 129,
           "leads": 5
         },
@@ -10193,7 +10193,7 @@
           "campaign_id": "120254126051200392",
           "campaign_name": "BEZPŁATNE SZKOLENIE W WARSZAWIE 09.12",
           "spend": 60.79,
-          "impressions": 2459,
+          "impressions": 2460,
           "clicks": 64,
           "leads": 3
         }
