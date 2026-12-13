@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T03:18:39.504Z",
+  "generated_at": "2026-12-13T10:07:49.937Z",
   "projects": [
     {
       "account_id": "act_1579613729153862",
@@ -3633,8 +3633,8 @@
           "date": "2026-12-11",
           "campaign_id": "120249784349800027",
           "campaign_name": "ОН Теплові насоси 04.12",
-          "spend": 34.41,
-          "impressions": 13414,
+          "spend": 34.42,
+          "impressions": 13416,
           "clicks": 167,
           "leads": 6
         },
@@ -3661,7 +3661,7 @@
           "campaign_id": "120249784349800027",
           "campaign_name": "ОН Теплові насоси 04.12",
           "spend": 33.86,
-          "impressions": 10431,
+          "impressions": 10460,
           "clicks": 143,
           "leads": 2
         },
@@ -3670,7 +3670,7 @@
           "campaign_id": "120249895684650027",
           "campaign_name": "ОН Проєктування 10.12",
           "spend": 5.66,
-          "impressions": 2122,
+          "impressions": 2124,
           "clicks": 52,
           "leads": 2
         },
@@ -3678,8 +3678,8 @@
           "date": "2026-12-12",
           "campaign_id": "120249895836830027",
           "campaign_name": "ОН Теплові насоси 10.12",
-          "spend": 10.08,
-          "impressions": 2387,
+          "spend": 10.09,
+          "impressions": 2393,
           "clicks": 28,
           "leads": 0
         }
@@ -4607,7 +4607,7 @@
         {
           "date": "2026-09-27",
           "campaign_id": "120246318509580292",
-          "campaign_name": "Вакансія СЕРВІСАНТ КИЇВ 12.08 – копі�� – копія",
+          "campaign_name": "Вакансія СЕРВІСАНТ КИЇВ 12.08 – копія �� копія",
           "spend": 9.52,
           "impressions": 1231,
           "clicks": 29,
@@ -4643,7 +4643,7 @@
         {
           "date": "2026-09-30",
           "campaign_id": "120246978949550292",
-          "campaign_name": "Пошук співпраці ОВІК (Проєктант)",
+          "campaign_name": "П��шук співпраці ОВІК (Проєктант)",
           "spend": 8.02,
           "impressions": 1109,
           "clicks": 25,
@@ -5284,7 +5284,7 @@
           "campaign_id": "120247250663800292",
           "campaign_name": "ТГ канал хвац",
           "spend": 6.25,
-          "impressions": 1998,
+          "impressions": 2004,
           "clicks": 34,
           "leads": 3
         }
@@ -5741,7 +5741,7 @@
         {
           "date": "2026-09-28",
           "campaign_id": "120250995433840749",
-          "campaign_name": "БРИГАДИ конткати 14.09",
+          "campaign_name": "БРИГАДИ конткат�� 14.09",
           "spend": 13.46,
           "impressions": 3151,
           "clicks": 43,
@@ -5804,7 +5804,7 @@
         {
           "date": "2026-10-04",
           "campaign_id": "120250995433840749",
-          "campaign_name": "БРИ��АДИ конткати 14.09",
+          "campaign_name": "БРИГАДИ конткати 14.09",
           "spend": 5.62,
           "impressions": 1076,
           "clicks": 14,
@@ -6443,7 +6443,7 @@
         {
           "date": "2026-11-24",
           "campaign_id": "120251996476260749",
-          "campaign_name": "ЛІДИ ТН Форма Максим питань",
+          "campaign_name": "ЛІДИ ТН Форма Ма��сим питань",
           "spend": 8.37,
           "impressions": 2959,
           "clicks": 52,
@@ -6569,7 +6569,7 @@
         {
           "date": "2026-11-30",
           "campaign_id": "120251996476260749",
-          "campaign_name": "ЛІДИ ТН Форма Максим питань",
+          "campaign_name": "ЛІДИ ТН Форма Макси�� питань",
           "spend": 5.15,
           "impressions": 1869,
           "clicks": 35,
@@ -6704,7 +6704,7 @@
         {
           "date": "2026-12-08",
           "campaign_id": "120252331399320749",
-          "campaign_name": "менеджер з продажів нові крео перезапуск – копія",
+          "campaign_name": "менеджер з продажів нові крео ��ерезапуск – копія",
           "spend": 3.36,
           "impressions": 737,
           "clicks": 13,
@@ -6767,7 +6767,7 @@
         {
           "date": "2026-12-11",
           "campaign_id": "120252331399320749",
-          "campaign_name": "менеджер з продажів нові крео перезапу��к – копія",
+          "campaign_name": "менеджер з продажів нові крео перезапуск – копія",
           "spend": 19.8,
           "impressions": 3363,
           "clicks": 87,
@@ -6777,8 +6777,8 @@
           "date": "2026-12-12",
           "campaign_id": "120251996476260749",
           "campaign_name": "ЛІДИ ТН Форма Максим питань",
-          "spend": 7.47,
-          "impressions": 3344,
+          "spend": 7.48,
+          "impressions": 3356,
           "clicks": 75,
           "leads": 5
         },
@@ -6786,8 +6786,8 @@
           "date": "2026-12-12",
           "campaign_id": "120252331399320749",
           "campaign_name": "менеджер з продажів нові крео перезапуск – копія",
-          "spend": 14.63,
-          "impressions": 2549,
+          "spend": 14.67,
+          "impressions": 2564,
           "clicks": 64,
           "leads": 1
         }
@@ -10147,8 +10147,8 @@
           "date": "2026-12-11",
           "campaign_id": "120253188106580392",
           "campaign_name": "f-gaz Anather",
-          "spend": 194.99,
-          "impressions": 6348,
+          "spend": 195.03,
+          "impressions": 6349,
           "clicks": 129,
           "leads": 5
         },
@@ -10165,8 +10165,8 @@
           "date": "2026-12-12",
           "campaign_id": "120245836336330392",
           "campaign_name": "Kurs 2 Klima new",
-          "spend": 102.93,
-          "impressions": 5229,
+          "spend": 102.94,
+          "impressions": 5242,
           "clicks": 81,
           "leads": 6
         },
@@ -10174,17 +10174,17 @@
           "date": "2026-12-12",
           "campaign_id": "120253188106580392",
           "campaign_name": "f-gaz Anather",
-          "spend": 207.35,
-          "impressions": 6387,
-          "clicks": 132,
+          "spend": 207.66,
+          "impressions": 6405,
+          "clicks": 133,
           "leads": 3
         },
         {
           "date": "2026-12-12",
           "campaign_id": "120254126051200392",
           "campaign_name": "BEZPŁATNE SZKOLENIE W WARSZAWIE 09.12",
-          "spend": 104.37,
-          "impressions": 4409,
+          "spend": 104.46,
+          "impressions": 4416,
           "clicks": 86,
           "leads": 6
         }
