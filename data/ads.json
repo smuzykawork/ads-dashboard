@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T05:41:15.514Z",
+  "generated_at": "2026-12-15T14:16:24.616Z",
   "projects": [
     {
       "account_id": "act_1579613729153862",
@@ -3634,7 +3634,7 @@
           "campaign_id": "120249784349800027",
           "campaign_name": "ОН Теплові насоси 04.12",
           "spend": 38.22,
-          "impressions": 11965,
+          "impressions": 11966,
           "clicks": 140,
           "leads": 5
         },
@@ -3660,8 +3660,8 @@
           "date": "2026-12-14",
           "campaign_id": "120249784349800027",
           "campaign_name": "ОН Теплові насоси 04.12",
-          "spend": 25.55,
-          "impressions": 8791,
+          "spend": 25.62,
+          "impressions": 8838,
           "clicks": 108,
           "leads": 3
         },
@@ -3669,8 +3669,8 @@
           "date": "2026-12-14",
           "campaign_id": "120249895684650027",
           "campaign_name": "ОН Проєктування 10.12",
-          "spend": 7.74,
-          "impressions": 2340,
+          "spend": 7.75,
+          "impressions": 2349,
           "clicks": 51,
           "leads": 5
         },
@@ -3679,7 +3679,7 @@
           "campaign_id": "120249895836830027",
           "campaign_name": "ОН Теплові насоси 10.12",
           "spend": 3.85,
-          "impressions": 665,
+          "impressions": 666,
           "clicks": 11,
           "leads": 0
         }
@@ -4949,7 +4949,7 @@
         {
           "date": "2026-11-12",
           "campaign_id": "120247250663800292",
-          "campaign_name": "ТГ канал хвац",
+          "campaign_name": "ТГ ��анал хвац",
           "spend": 5.91,
           "impressions": 2249,
           "clicks": 35,
@@ -5239,7 +5239,7 @@
           "campaign_id": "120247250663800292",
           "campaign_name": "ТГ канал хвац",
           "spend": 5.43,
-          "impressions": 2048,
+          "impressions": 2057,
           "clicks": 33,
           "leads": 2
         }
@@ -5289,7 +5289,7 @@
         {
           "id": "120251996476260749",
           "name": "ЛІДИ ТН Форма Максим питань",
-          "status": "PAUSED",
+          "status": "ACTIVE",
           "objective": "OUTCOME_LEADS"
         },
         {
@@ -5534,7 +5534,7 @@
         {
           "date": "2026-09-22",
           "campaign_id": "120250995433840749",
-          "campaign_name": "Б��ИГАДИ конткати 14.09",
+          "campaign_name": "БРИГАДИ конткати 14.09",
           "spend": 39.6,
           "impressions": 9328,
           "clicks": 151,
@@ -5705,7 +5705,7 @@
         {
           "date": "2026-10-04",
           "campaign_id": "120250995433840749",
-          "campaign_name": "БРИГАДИ конткати 14.09",
+          "campaign_name": "Б��ИГАДИ конткати 14.09",
           "spend": 5.62,
           "impressions": 1076,
           "clicks": 14,
@@ -6119,7 +6119,7 @@
         {
           "date": "2026-11-04",
           "campaign_id": "120251760159240749",
-          "campaign_name": "ТН Майкон��",
+          "campaign_name": "ТН Майконд",
           "spend": 8.87,
           "impressions": 2227,
           "clicks": 74,
@@ -6353,7 +6353,7 @@
         {
           "date": "2026-11-24",
           "campaign_id": "120252047170900749",
-          "campaign_name": "ЛІДИ ТН Форма макс питань КУРОРТИ",
+          "campaign_name": "ЛІДИ ТН Форма макс питань ��УРОРТИ",
           "spend": 6.12,
           "impressions": 3057,
           "clicks": 32,
@@ -6488,7 +6488,7 @@
         {
           "date": "2026-12-01",
           "campaign_id": "120251996476260749",
-          "campaign_name": "ЛІДИ ТН Форма Максим питань",
+          "campaign_name": "ЛІДИ ТН Фо��ма Максим питань",
           "spend": 3.89,
           "impressions": 1514,
           "clicks": 38,
@@ -6524,7 +6524,7 @@
         {
           "date": "2026-12-03",
           "campaign_id": "120252127072250749",
-          "campaign_name": "мен��джер з продажів",
+          "campaign_name": "менеджер з продажів",
           "spend": 16.09,
           "impressions": 3649,
           "clicks": 105,
@@ -6698,7 +6698,7 @@
           "campaign_name": "ЛІДИ ТН Форма Максим питань",
           "spend": 13.68,
           "impressions": 7813,
-          "clicks": 164,
+          "clicks": 167,
           "leads": 6
         },
         {
@@ -6723,9 +6723,9 @@
           "date": "2026-12-14",
           "campaign_id": "120252331399320749",
           "campaign_name": "менеджер з продажів нові крео перезапуск – копія",
-          "spend": 18.13,
-          "impressions": 3652,
-          "clicks": 76,
+          "spend": 18.24,
+          "impressions": 3678,
+          "clicks": 77,
           "leads": 4
         }
       ]
@@ -10102,8 +10102,8 @@
           "date": "2026-12-13",
           "campaign_id": "120253188106580392",
           "campaign_name": "f-gaz Anather",
-          "spend": 147.23,
-          "impressions": 4614,
+          "spend": 147.24,
+          "impressions": 4615,
           "clicks": 92,
           "leads": 5
         },
@@ -10120,8 +10120,8 @@
           "date": "2026-12-14",
           "campaign_id": "120245836336330392",
           "campaign_name": "Kurs 2 Klima new",
-          "spend": 89.65,
-          "impressions": 4473,
+          "spend": 89.93,
+          "impressions": 4496,
           "clicks": 49,
           "leads": 0
         },
@@ -10129,8 +10129,8 @@
           "date": "2026-12-14",
           "campaign_id": "120253188106580392",
           "campaign_name": "f-gaz Anather",
-          "spend": 87.66,
-          "impressions": 3004,
+          "spend": 87.98,
+          "impressions": 3031,
           "clicks": 57,
           "leads": 1
         },
@@ -10138,8 +10138,8 @@
           "date": "2026-12-14",
           "campaign_id": "120254126051200392",
           "campaign_name": "BEZPŁATNE SZKOLENIE W WARSZAWIE 09.12",
-          "spend": 68.12,
-          "impressions": 2479,
+          "spend": 68.18,
+          "impressions": 2486,
           "clicks": 37,
           "leads": 1
         }
