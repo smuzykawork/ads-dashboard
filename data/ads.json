@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T12:17:31.963Z",
+  "generated_at": "2026-12-16T12:53:39.509Z",
   "projects": [
     {
       "account_id": "act_1579613729153862",
@@ -5696,7 +5696,7 @@
         {
           "date": "2026-10-08",
           "campaign_id": "120250995433840749",
-          "campaign_name": "БРИГАД�� конткати 14.09",
+          "campaign_name": "БРИГАДИ конткати 14.09",
           "spend": 5.09,
           "impressions": 1213,
           "clicks": 23,
@@ -5723,7 +5723,7 @@
         {
           "date": "2026-10-09",
           "campaign_id": "120251126564730749",
-          "campaign_name": "Вебін��р курс майконд 30.09",
+          "campaign_name": "Вебінар курс майконд 30.09",
           "spend": 34.74,
           "impressions": 8802,
           "clicks": 124,
@@ -5777,7 +5777,7 @@
         {
           "date": "2026-10-12",
           "campaign_id": "120251126564730749",
-          "campaign_name": "Вебінар курс ��айконд 30.09",
+          "campaign_name": "Вебінар курс майконд 30.09",
           "spend": 15.41,
           "impressions": 3266,
           "clicks": 52,
@@ -6173,7 +6173,7 @@
         {
           "date": "2026-11-15",
           "campaign_id": "120251919249500749",
-          "campaign_name": "БРИГ��ДИ анкета Сайт2",
+          "campaign_name": "БРИГАДИ анкета Сайт2",
           "spend": 19.26,
           "impressions": 3176,
           "clicks": 30,
@@ -6371,7 +6371,7 @@
         {
           "date": "2026-11-27",
           "campaign_id": "120252047170900749",
-          "campaign_name": "ЛІДИ ТН Форма макс питань К��РОРТИ",
+          "campaign_name": "ЛІДИ ТН Форма макс питань КУРОРТИ",
           "spend": 1.56,
           "impressions": 697,
           "clicks": 4,
@@ -6650,7 +6650,7 @@
         {
           "date": "2026-12-13",
           "campaign_id": "120251996476260749",
-          "campaign_name": "ЛІДИ ТН Форма Максим питань",
+          "campaign_name": "ЛІДИ ТН Фо��ма Максим питань",
           "spend": 13.68,
           "impressions": 7813,
           "clicks": 167,
@@ -6659,7 +6659,7 @@
         {
           "date": "2026-12-13",
           "campaign_id": "120252331399320749",
-          "campaign_name": "менеджер з продажів нові крео перезапуск – коп��я",
+          "campaign_name": "менеджер з продажів нові крео перезапуск – копія",
           "spend": 20.24,
           "impressions": 4044,
           "clicks": 67,
@@ -7567,7 +7567,7 @@
         {
           "id": "120254126051200392",
           "name": "BEZPŁATNE SZKOLENIE W WARSZAWIE 09.12",
-          "status": "ACTIVE",
+          "status": "PAUSED",
           "objective": "OUTCOME_LEADS"
         },
         {
@@ -7579,7 +7579,7 @@
         {
           "id": "120253188106580392",
           "name": "f-gaz Anather",
-          "status": "ACTIVE",
+          "status": "PAUSED",
           "objective": "OUTCOME_LEADS"
         },
         {
@@ -7729,7 +7729,7 @@
         {
           "id": "120245836336330392",
           "name": "Kurs 2 Klima new",
-          "status": "ACTIVE",
+          "status": "PAUSED",
           "objective": "OUTCOME_LEADS"
         },
         {
@@ -10102,8 +10102,8 @@
           "date": "2026-12-15",
           "campaign_id": "120245836336330392",
           "campaign_name": "Kurs 2 Klima new",
-          "spend": 100.77,
-          "impressions": 5760,
+          "spend": 100.78,
+          "impressions": 5761,
           "clicks": 78,
           "leads": 8
         },
@@ -10111,8 +10111,8 @@
           "date": "2026-12-15",
           "campaign_id": "120253188106580392",
           "campaign_name": "f-gaz Anather",
-          "spend": 119.38,
-          "impressions": 3728,
+          "spend": 120.3,
+          "impressions": 3729,
           "clicks": 66,
           "leads": 2
         },
