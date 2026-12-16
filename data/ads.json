@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T01:02:34.588Z",
+  "generated_at": "2026-12-16T01:34:28.175Z",
   "projects": [
     {
       "account_id": "act_1579613729153862",
@@ -3670,7 +3670,7 @@
           "campaign_id": "120249895684650027",
           "campaign_name": "ОН Проєктування 10.12",
           "spend": 12.77,
-          "impressions": 4378,
+          "impressions": 4379,
           "clicks": 55,
           "leads": 3
         }
@@ -4544,7 +4544,7 @@
         {
           "date": "2026-09-30",
           "campaign_id": "120246978949550292",
-          "campaign_name": "Пошук співпраці ОВІК (Проєктант)",
+          "campaign_name": "Пошук співпраці ОВІК (Про��ктант)",
           "spend": 8.02,
           "impressions": 1109,
           "clicks": 25,
@@ -4994,7 +4994,7 @@
         {
           "date": "2026-11-21",
           "campaign_id": "120247250663800292",
-          "campaign_name": "ТГ канал хвац",
+          "campaign_name": "ТГ канал ��вац",
           "spend": 6.15,
           "impressions": 1523,
           "clicks": 21,
@@ -5211,8 +5211,8 @@
           "date": "2026-12-15",
           "campaign_id": "120247250663800292",
           "campaign_name": "ТГ канал хвац",
-          "spend": 7.43,
-          "impressions": 2467,
+          "spend": 7.44,
+          "impressions": 2468,
           "clicks": 30,
           "leads": 4
         }
@@ -6578,7 +6578,7 @@
         {
           "date": "2026-12-09",
           "campaign_id": "120252255876640749",
-          "campaign_name": "менедж��р з продажів нові крео",
+          "campaign_name": "менеджер з продажів нові крео",
           "spend": 0,
           "impressions": 0,
           "clicks": 0,
@@ -6587,7 +6587,7 @@
         {
           "date": "2026-12-09",
           "campaign_id": "120252331399320749",
-          "campaign_name": "менеджер з продажів нові крео п��резапуск – копія",
+          "campaign_name": "менеджер з продажів нові крео перезапуск – копія",
           "spend": 25.21,
           "impressions": 5476,
           "clicks": 121,
@@ -6695,9 +6695,9 @@
         {
           "date": "2026-12-15",
           "campaign_id": "120252331399320749",
-          "campaign_name": "менеджер з п��одажів нові крео перезапуск – копія",
-          "spend": 18.2,
-          "impressions": 2755,
+          "campaign_name": "менеджер з продажів нові крео перезапуск – копія",
+          "spend": 18.54,
+          "impressions": 2756,
           "clicks": 48,
           "leads": 1
         }
@@ -10102,8 +10102,8 @@
           "date": "2026-12-15",
           "campaign_id": "120245836336330392",
           "campaign_name": "Kurs 2 Klima new",
-          "spend": 100.18,
-          "impressions": 5702,
+          "spend": 100.2,
+          "impressions": 5705,
           "clicks": 78,
           "leads": 8
         },
@@ -10111,8 +10111,8 @@
           "date": "2026-12-15",
           "campaign_id": "120253188106580392",
           "campaign_name": "f-gaz Anather",
-          "spend": 118.95,
-          "impressions": 3703,
+          "spend": 118.96,
+          "impressions": 3704,
           "clicks": 66,
           "leads": 2
         },
