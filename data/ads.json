@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T02:50:35.320Z",
+  "generated_at": "2026-12-17T07:32:59.487Z",
   "projects": [
     {
       "account_id": "act_1579613729153862",
@@ -3643,7 +3643,7 @@
           "campaign_id": "120249784349800027",
           "campaign_name": "ОН Теплові насоси 04.12",
           "spend": 36.55,
-          "impressions": 10883,
+          "impressions": 10884,
           "clicks": 137,
           "leads": 1
         },
@@ -3660,9 +3660,9 @@
           "date": "2026-12-16",
           "campaign_id": "120249784349800027",
           "campaign_name": "ОН Теплові насоси 04.12",
-          "spend": 47.54,
-          "impressions": 12932,
-          "clicks": 144,
+          "spend": 47.71,
+          "impressions": 13003,
+          "clicks": 145,
           "leads": 1
         },
         {
@@ -3670,7 +3670,7 @@
           "campaign_id": "120249895684650027",
           "campaign_name": "ОН Проєктування 10.12",
           "spend": 12.41,
-          "impressions": 3845,
+          "impressions": 3853,
           "clicks": 43,
           "leads": 1
         }
@@ -5057,7 +5057,7 @@
         {
           "date": "2026-12-01",
           "campaign_id": "120247250663800292",
-          "campaign_name": "ТГ канал х��ац",
+          "campaign_name": "ТГ канал хвац",
           "spend": 7.18,
           "impressions": 2257,
           "clicks": 30,
@@ -5193,9 +5193,9 @@
           "date": "2026-12-16",
           "campaign_id": "120247250663800292",
           "campaign_name": "ТГ канал хвац",
-          "spend": 6.51,
-          "impressions": 2387,
-          "clicks": 34,
+          "spend": 6.54,
+          "impressions": 2410,
+          "clicks": 37,
           "leads": 3
         }
       ]
@@ -5507,7 +5507,7 @@
         {
           "date": "2026-09-25",
           "campaign_id": "120250995433840749",
-          "campaign_name": "БРИГАДИ конткат�� 14.09",
+          "campaign_name": "БРИГАДИ конткати 14.09",
           "spend": 16.99,
           "impressions": 4039,
           "clicks": 69,
@@ -5633,7 +5633,7 @@
         {
           "date": "2026-10-05",
           "campaign_id": "120250995433840749",
-          "campaign_name": "БРИГАДИ к��нткати 14.09",
+          "campaign_name": "БРИГАДИ конткати 14.09",
           "spend": 4.51,
           "impressions": 1147,
           "clicks": 18,
@@ -6425,7 +6425,7 @@
         {
           "date": "2026-12-02",
           "campaign_id": "120252127072250749",
-          "campaign_name": "мене��жер з продажів",
+          "campaign_name": "менеджер з продажів",
           "spend": 21.28,
           "impressions": 5633,
           "clicks": 186,
@@ -6650,7 +6650,7 @@
         {
           "date": "2026-12-15",
           "campaign_id": "120251996476260749",
-          "campaign_name": "ЛІД�� ТН Форма Максим питань",
+          "campaign_name": "ЛІДИ ТН Форма Максим питань",
           "spend": 5.07,
           "impressions": 2933,
           "clicks": 56,
@@ -6670,7 +6670,7 @@
           "campaign_id": "120251996476260749",
           "campaign_name": "ЛІДИ ТН Форма Максим питань",
           "spend": 7.17,
-          "impressions": 4051,
+          "impressions": 4063,
           "clicks": 92,
           "leads": 9
         },
@@ -6678,8 +6678,8 @@
           "date": "2026-12-16",
           "campaign_id": "120252331399320749",
           "campaign_name": "менеджер з продажів нові крео перезапуск – копія",
-          "spend": 20.69,
-          "impressions": 3382,
+          "spend": 20.71,
+          "impressions": 3403,
           "clicks": 61,
           "leads": 2
         }
@@ -10102,8 +10102,8 @@
           "date": "2026-12-16",
           "campaign_id": "120253188106580392",
           "campaign_name": "f-gaz Anather",
-          "spend": 46.35,
-          "impressions": 1325,
+          "spend": 46.39,
+          "impressions": 1328,
           "clicks": 28,
           "leads": 1
         },
@@ -10111,9 +10111,9 @@
           "date": "2026-12-16",
           "campaign_id": "120254126051200392",
           "campaign_name": "BEZPŁATNE SZKOLENIE W WARSZAWIE 09.12",
-          "spend": 28.22,
-          "impressions": 1048,
-          "clicks": 30,
+          "spend": 28.3,
+          "impressions": 1049,
+          "clicks": 31,
           "leads": 3
         }
       ]
