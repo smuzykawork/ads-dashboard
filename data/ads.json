@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T16:57:02.035Z",
+  "generated_at": "2026-12-17T19:52:20.751Z",
   "projects": [
     {
       "account_id": "act_1579613729153862",
@@ -3660,8 +3660,8 @@
           "date": "2026-12-16",
           "campaign_id": "120249784349800027",
           "campaign_name": "ОН Теплові насоси 04.12",
-          "spend": 48.04,
-          "impressions": 13028,
+          "spend": 48.08,
+          "impressions": 13032,
           "clicks": 145,
           "leads": 1
         },
@@ -3670,7 +3670,7 @@
           "campaign_id": "120249895684650027",
           "campaign_name": "ОН Проєктування 10.12",
           "spend": 12.41,
-          "impressions": 3858,
+          "impressions": 3859,
           "clicks": 43,
           "leads": 1
         }
@@ -5194,7 +5194,7 @@
           "campaign_id": "120247250663800292",
           "campaign_name": "ТГ канал хвац",
           "spend": 6.54,
-          "impressions": 2417,
+          "impressions": 2419,
           "clicks": 37,
           "leads": 3
         }
@@ -5930,7 +5930,7 @@
         {
           "date": "2026-10-25",
           "campaign_id": "120250995433840749",
-          "campaign_name": "БРИГАДИ кон��кати 14.09",
+          "campaign_name": "БРИГАДИ конткати 14.09",
           "spend": 6.55,
           "impressions": 1167,
           "clicks": 17,
@@ -6218,7 +6218,7 @@
         {
           "date": "2026-11-21",
           "campaign_id": "120252047170900749",
-          "campaign_name": "ЛІДИ ТН Форма макс питань КУРОРТИ",
+          "campaign_name": "ЛІДИ ТН Форма макс питань КУРОРТ��",
           "spend": 0.64,
           "impressions": 193,
           "clicks": 0,
@@ -6605,7 +6605,7 @@
         {
           "date": "2026-12-12",
           "campaign_id": "120252331399320749",
-          "campaign_name": "менеджер з продажів нові крео перезапуск – копія",
+          "campaign_name": "менеджер з продажів нові крео пере��апуск – копія",
           "spend": 14.67,
           "impressions": 2569,
           "clicks": 64,
@@ -6670,7 +6670,7 @@
           "campaign_id": "120251996476260749",
           "campaign_name": "ЛІДИ ТН Форма Максим питань",
           "spend": 7.2,
-          "impressions": 4075,
+          "impressions": 4077,
           "clicks": 95,
           "leads": 9
         },
