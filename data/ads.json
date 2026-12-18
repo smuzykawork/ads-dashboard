@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T18:15:14.367Z",
+  "generated_at": "2026-12-18T19:16:56.106Z",
   "projects": [
     {
       "account_id": "act_1579613729153862",
@@ -3652,7 +3652,7 @@
           "campaign_id": "120249784349800027",
           "campaign_name": "ОН Теплові насоси 04.12",
           "spend": 47.45,
-          "impressions": 14233,
+          "impressions": 14234,
           "clicks": 169,
           "leads": 8
         },
@@ -3661,7 +3661,7 @@
           "campaign_id": "120249895684650027",
           "campaign_name": "ОН Проєктування 10.12",
           "spend": 11.73,
-          "impressions": 3707,
+          "impressions": 3708,
           "clicks": 44,
           "leads": 3
         }
@@ -4724,7 +4724,7 @@
         {
           "date": "2026-10-28",
           "campaign_id": "120247250663800292",
-          "campaign_name": "ТГ канал хвац",
+          "campaign_name": "��Г канал хвац",
           "spend": 7.6,
           "impressions": 2798,
           "clicks": 64,
@@ -5552,7 +5552,7 @@
         {
           "date": "2026-09-29",
           "campaign_id": "120250995433840749",
-          "campaign_name": "БРИГАДИ конткати 14.09",
+          "campaign_name": "БРИГАДИ контк��ти 14.09",
           "spend": 5.15,
           "impressions": 1094,
           "clicks": 11,
@@ -6669,8 +6669,8 @@
           "date": "2026-12-17",
           "campaign_id": "120252331399320749",
           "campaign_name": "менеджер з продажів нові крео перезапуск – копія",
-          "spend": 22.22,
-          "impressions": 4279,
+          "spend": 22.23,
+          "impressions": 4280,
           "clicks": 63,
           "leads": 3
         }
