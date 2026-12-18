@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T22:16:14.982Z",
+  "generated_at": "2026-12-18T23:06:11.412Z",
   "projects": [
     {
       "account_id": "act_1579613729153862",
@@ -3625,7 +3625,7 @@
           "campaign_id": "120249784349800027",
           "campaign_name": "ОН Теплові насоси 04.12",
           "spend": 47.47,
-          "impressions": 14239,
+          "impressions": 14240,
           "clicks": 169,
           "leads": 8
         },
@@ -3642,8 +3642,8 @@
           "date": "2026-12-18",
           "campaign_id": "120249784349800027",
           "campaign_name": "ОН Теплові насоси 04.12",
-          "spend": 43.4,
-          "impressions": 11436,
+          "spend": 43.42,
+          "impressions": 11451,
           "clicks": 133,
           "leads": 4
         },
@@ -3651,8 +3651,8 @@
           "date": "2026-12-18",
           "campaign_id": "120249895684650027",
           "campaign_name": "ОН Проєктування 10.12",
-          "spend": 10.82,
-          "impressions": 2843,
+          "spend": 10.83,
+          "impressions": 2847,
           "clicks": 32,
           "leads": 0
         }
@@ -4913,7 +4913,7 @@
         {
           "date": "2026-11-19",
           "campaign_id": "120247250663800292",
-          "campaign_name": "ТГ к��нал хвац",
+          "campaign_name": "ТГ канал хвац",
           "spend": 7.38,
           "impressions": 2134,
           "clicks": 41,
@@ -5175,8 +5175,8 @@
           "date": "2026-12-18",
           "campaign_id": "120247250663800292",
           "campaign_name": "ТГ канал хвац",
-          "spend": 7.22,
-          "impressions": 1806,
+          "spend": 7.25,
+          "impressions": 1811,
           "clicks": 40,
           "leads": 3
         }
@@ -5444,7 +5444,7 @@
         {
           "date": "2026-09-25",
           "campaign_id": "120250995433840749",
-          "campaign_name": "БРИГАДИ к��нткати 14.09",
+          "campaign_name": "БРИГАДИ конткати 14.09",
           "spend": 16.99,
           "impressions": 4039,
           "clicks": 69,
@@ -5660,7 +5660,7 @@
         {
           "date": "2026-10-11",
           "campaign_id": "120251126564730749",
-          "campaign_name": "Вебінар курс майконд 30.09",
+          "campaign_name": "Вебінар курс майк��нд 30.09",
           "spend": 18.28,
           "impressions": 3269,
           "clicks": 37,
@@ -6200,7 +6200,7 @@
         {
           "date": "2026-11-24",
           "campaign_id": "120251996476260749",
-          "campaign_name": "ЛІДИ ТН Форма Ма��сим питань",
+          "campaign_name": "ЛІДИ ТН Форма Максим питань",
           "spend": 8.37,
           "impressions": 2959,
           "clicks": 52,
@@ -6326,7 +6326,7 @@
         {
           "date": "2026-11-30",
           "campaign_id": "120251996476260749",
-          "campaign_name": "ЛІДИ ТН Форма Макси�� питань",
+          "campaign_name": "ЛІДИ ТН Форма Максим питань",
           "spend": 5.15,
           "impressions": 1869,
           "clicks": 35,
@@ -6461,7 +6461,7 @@
         {
           "date": "2026-12-08",
           "campaign_id": "120252331399320749",
-          "campaign_name": "менеджер з продажів нові крео ��ерезапуск – копія",
+          "campaign_name": "менеджер з продажів нові крео перезапуск – копія",
           "spend": 3.36,
           "impressions": 737,
           "clicks": 13,
@@ -6642,8 +6642,8 @@
           "date": "2026-12-18",
           "campaign_id": "120252331399320749",
           "campaign_name": "менеджер з продажів нові крео перезапуск – копія",
-          "spend": 18.89,
-          "impressions": 2507,
+          "spend": 18.92,
+          "impressions": 2511,
           "clicks": 33,
           "leads": 1
         }
@@ -8712,15 +8712,6 @@
         }
       ],
       "daily": [
-        {
-          "date": "2026-09-19",
-          "campaign_id": "120252681991680392",
-          "campaign_name": "F-Gaz forma Webinar",
-          "spend": 181.54,
-          "impressions": 4959,
-          "clicks": 85,
-          "leads": 9
-        },
         {
           "date": "2026-09-20",
           "campaign_id": "120252681991680392",
