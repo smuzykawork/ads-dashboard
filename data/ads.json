@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T14:56:17.914Z",
+  "generated_at": "2026-12-18T18:15:14.367Z",
   "projects": [
     {
       "account_id": "act_1579613729153862",
@@ -3651,8 +3651,8 @@
           "date": "2026-12-17",
           "campaign_id": "120249784349800027",
           "campaign_name": "ОН Теплові насоси 04.12",
-          "spend": 47.44,
-          "impressions": 14226,
+          "spend": 47.45,
+          "impressions": 14233,
           "clicks": 169,
           "leads": 8
         },
@@ -3661,7 +3661,7 @@
           "campaign_id": "120249895684650027",
           "campaign_name": "ОН Проєктування 10.12",
           "spend": 11.73,
-          "impressions": 3705,
+          "impressions": 3707,
           "clicks": 44,
           "leads": 3
         }
@@ -5176,7 +5176,7 @@
           "campaign_id": "120247250663800292",
           "campaign_name": "ТГ канал хвац",
           "spend": 6.54,
-          "impressions": 2419,
+          "impressions": 2420,
           "clicks": 37,
           "leads": 3
         },
@@ -5185,7 +5185,7 @@
           "campaign_id": "120247250663800292",
           "campaign_name": "ТГ канал хвац",
           "spend": 7.56,
-          "impressions": 2532,
+          "impressions": 2535,
           "clicks": 55,
           "leads": 6
         }
