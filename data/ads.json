@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T08:02:53.735Z",
+  "generated_at": "2026-12-18T13:09:41.536Z",
   "projects": [
     {
       "account_id": "act_1579613729153862",
@@ -3634,7 +3634,7 @@
           "campaign_id": "120249784349800027",
           "campaign_name": "ОН Теплові насоси 04.12",
           "spend": 48.09,
-          "impressions": 13033,
+          "impressions": 13034,
           "clicks": 145,
           "leads": 1
         },
@@ -3651,8 +3651,8 @@
           "date": "2026-12-17",
           "campaign_id": "120249784349800027",
           "campaign_name": "ОН Теплові насоси 04.12",
-          "spend": 47.38,
-          "impressions": 14193,
+          "spend": 47.44,
+          "impressions": 14222,
           "clicks": 169,
           "leads": 8
         },
@@ -3661,7 +3661,7 @@
           "campaign_id": "120249895684650027",
           "campaign_name": "ОН Проєктування 10.12",
           "spend": 11.73,
-          "impressions": 3700,
+          "impressions": 3704,
           "clicks": 44,
           "leads": 3
         }
@@ -4796,7 +4796,7 @@
         {
           "date": "2026-11-05",
           "campaign_id": "120247250663800292",
-          "campaign_name": "ТГ канал хвац",
+          "campaign_name": "��Г канал хвац",
           "spend": 8.25,
           "impressions": 2907,
           "clicks": 41,
@@ -4877,7 +4877,7 @@
         {
           "date": "2026-11-13",
           "campaign_id": "120247250663800292",
-          "campaign_name": "ТГ кана�� хвац",
+          "campaign_name": "ТГ канал хвац",
           "spend": 8.38,
           "impressions": 2265,
           "clicks": 34,
@@ -5184,8 +5184,8 @@
           "date": "2026-12-17",
           "campaign_id": "120247250663800292",
           "campaign_name": "ТГ канал хвац",
-          "spend": 7.55,
-          "impressions": 2529,
+          "spend": 7.56,
+          "impressions": 2532,
           "clicks": 55,
           "leads": 6
         }
@@ -5435,7 +5435,7 @@
         {
           "date": "2026-09-22",
           "campaign_id": "120251126564730749",
-          "campaign_name": "Вебінар курс майконд 30.09",
+          "campaign_name": "Вебінар курс майк��нд 30.09",
           "spend": 3.82,
           "impressions": 696,
           "clicks": 23,
@@ -5534,7 +5534,7 @@
         {
           "date": "2026-09-28",
           "campaign_id": "120250995433840749",
-          "campaign_name": "БРИГАДИ ��онткати 14.09",
+          "campaign_name": "БРИГАДИ конткати 14.09",
           "spend": 13.46,
           "impressions": 3151,
           "clicks": 43,
@@ -6056,7 +6056,7 @@
         {
           "date": "2026-11-07",
           "campaign_id": "120251760159240749",
-          "campaign_name": "ТН Майконд",
+          "campaign_name": "ТН Ма��конд",
           "spend": 37.65,
           "impressions": 8334,
           "clicks": 158,
@@ -6643,7 +6643,7 @@
           "campaign_id": "120251996476260749",
           "campaign_name": "ЛІДИ ТН Форма Максим питань",
           "spend": 7.2,
-          "impressions": 4077,
+          "impressions": 4078,
           "clicks": 95,
           "leads": 9
         },
@@ -6669,9 +6669,9 @@
           "date": "2026-12-17",
           "campaign_id": "120252331399320749",
           "campaign_name": "менеджер з продажів нові крео перезапуск – копія",
-          "spend": 22.13,
-          "impressions": 4263,
-          "clicks": 62,
+          "spend": 22.22,
+          "impressions": 4277,
+          "clicks": 63,
           "leads": 3
         }
       ]
