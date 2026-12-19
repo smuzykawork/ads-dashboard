@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T23:36:11.338Z",
+  "generated_at": "2026-12-19T01:28:59.598Z",
   "projects": [
     {
       "account_id": "act_1579613729153862",
@@ -3625,7 +3625,7 @@
           "campaign_id": "120249784349800027",
           "campaign_name": "ОН Теплові насоси 04.12",
           "spend": 47.47,
-          "impressions": 14240,
+          "impressions": 14241,
           "clicks": 169,
           "leads": 8
         },
@@ -3642,8 +3642,8 @@
           "date": "2026-12-18",
           "campaign_id": "120249784349800027",
           "campaign_name": "ОН Теплові насоси 04.12",
-          "spend": 43.44,
-          "impressions": 11456,
+          "spend": 43.46,
+          "impressions": 11469,
           "clicks": 133,
           "leads": 4
         },
@@ -3652,7 +3652,7 @@
           "campaign_id": "120249895684650027",
           "campaign_name": "ОН Проєктування 10.12",
           "spend": 10.83,
-          "impressions": 2847,
+          "impressions": 2850,
           "clicks": 32,
           "leads": 0
         }
@@ -4445,7 +4445,7 @@
         {
           "date": "2026-09-27",
           "campaign_id": "120246318509580292",
-          "campaign_name": "Вак��нсія СЕРВІСАНТ КИЇВ 12.08 – копія – копія",
+          "campaign_name": "Вакансія СЕРВІСАНТ КИЇВ 12.08 – копія – копія",
           "spend": 9.52,
           "impressions": 1231,
           "clicks": 29,
@@ -4463,7 +4463,7 @@
         {
           "date": "2026-09-28",
           "campaign_id": "120246978949550292",
-          "campaign_name": "Пошук ��півпраці ОВІК (Проєктант)",
+          "campaign_name": "Пошук співпраці ОВІК (Проєктант)",
           "spend": 3.62,
           "impressions": 605,
           "clicks": 12,
@@ -4616,7 +4616,7 @@
         {
           "date": "2026-10-20",
           "campaign_id": "120246711269350292",
-          "campaign_name": "х��ер тн ж 14.09",
+          "campaign_name": "хаер тн ж 14.09",
           "spend": 31.38,
           "impressions": 11147,
           "clicks": 164,
@@ -4661,7 +4661,7 @@
         {
           "date": "2026-10-23",
           "campaign_id": "120247250663800292",
-          "campaign_name": "ТГ канал хвац",
+          "campaign_name": "ТГ ка��ал хвац",
           "spend": 6.1,
           "impressions": 2672,
           "clicks": 40,
@@ -5175,8 +5175,8 @@
           "date": "2026-12-18",
           "campaign_id": "120247250663800292",
           "campaign_name": "ТГ канал хвац",
-          "spend": 7.25,
-          "impressions": 1813,
+          "spend": 7.27,
+          "impressions": 1815,
           "clicks": 40,
           "leads": 3
         }
@@ -6209,7 +6209,7 @@
         {
           "date": "2026-11-24",
           "campaign_id": "120252047170900749",
-          "campaign_name": "ЛІДИ ТН Форма макс питань КУРОРТИ",
+          "campaign_name": "ЛІДИ ТН Форма ма��с питань КУРОРТИ",
           "spend": 6.12,
           "impressions": 3057,
           "clicks": 32,
@@ -6380,7 +6380,7 @@
         {
           "date": "2026-12-03",
           "campaign_id": "120252127072250749",
-          "campaign_name": "менеджер з продажів",
+          "campaign_name": "менеджер з продаж��в",
           "spend": 16.09,
           "impressions": 3649,
           "clicks": 105,
@@ -6642,8 +6642,8 @@
           "date": "2026-12-18",
           "campaign_id": "120252331399320749",
           "campaign_name": "менеджер з продажів нові крео перезапуск – копія",
-          "spend": 18.92,
-          "impressions": 2511,
+          "spend": 18.96,
+          "impressions": 2514,
           "clicks": 33,
           "leads": 1
         }
