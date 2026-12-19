@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T15:50:22.124Z",
+  "generated_at": "2026-12-19T18:42:29.515Z",
   "projects": [
     {
       "account_id": "act_1579613729153862",
@@ -3643,7 +3643,7 @@
           "campaign_id": "120249784349800027",
           "campaign_name": "ОН Теплові насоси 04.12",
           "spend": 43.64,
-          "impressions": 11538,
+          "impressions": 11541,
           "clicks": 133,
           "leads": 4
         },
@@ -3651,8 +3651,8 @@
           "date": "2026-12-18",
           "campaign_id": "120249895684650027",
           "campaign_name": "ОН Проєктування 10.12",
-          "spend": 10.85,
-          "impressions": 2864,
+          "spend": 10.86,
+          "impressions": 2865,
           "clicks": 32,
           "leads": 0
         }
@@ -4436,7 +4436,7 @@
         {
           "date": "2026-09-26",
           "campaign_id": "120246888745410292",
-          "campaign_name": "Менеджер з продажу ТН",
+          "campaign_name": "��енеджер з продажу ТН",
           "spend": 16.86,
           "impressions": 924,
           "clicks": 34,
@@ -4445,7 +4445,7 @@
         {
           "date": "2026-09-27",
           "campaign_id": "120246318509580292",
-          "campaign_name": "Вакансія СЕР��ІСАНТ КИЇВ 12.08 – копія – копія",
+          "campaign_name": "Вакансія СЕРВІСАНТ КИЇВ 12.08 – копія – копія",
           "spend": 9.52,
           "impressions": 1231,
           "clicks": 29,
@@ -5921,7 +5921,7 @@
         {
           "date": "2026-10-31",
           "campaign_id": "120250995433840749",
-          "campaign_name": "БРИ��АДИ конткати 14.09",
+          "campaign_name": "БРИГАДИ конткати 14.09",
           "spend": 4.41,
           "impressions": 1249,
           "clicks": 19,
@@ -6326,7 +6326,7 @@
         {
           "date": "2026-11-30",
           "campaign_id": "120251996476260749",
-          "campaign_name": "ЛІДИ ТН Форма Максим питань",
+          "campaign_name": "ЛІ��И ТН Форма Максим питань",
           "spend": 5.15,
           "impressions": 1869,
           "clicks": 35,
@@ -6569,7 +6569,7 @@
         {
           "date": "2026-12-14",
           "campaign_id": "120251996476260749",
-          "campaign_name": "ЛІДИ ТН Форма М��ксим питань",
+          "campaign_name": "ЛІДИ ТН Форма Максим питань",
           "spend": 0,
           "impressions": 0,
           "clicks": 0,
@@ -6643,7 +6643,7 @@
           "campaign_id": "120252331399320749",
           "campaign_name": "менеджер з продажів нові крео перезапуск – копія",
           "spend": 19.01,
-          "impressions": 2535,
+          "impressions": 2536,
           "clicks": 33,
           "leads": 1
         }
