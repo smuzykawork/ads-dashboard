@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T18:41:51.159Z",
+  "generated_at": "2026-12-20T18:52:15.321Z",
   "projects": [
     {
       "account_id": "act_1579613729153862",
@@ -3634,7 +3634,7 @@
           "campaign_id": "120249784349800027",
           "campaign_name": "ОН Теплові насоси 04.12",
           "spend": 40.34,
-          "impressions": 10086,
+          "impressions": 10087,
           "clicks": 135,
           "leads": 5
         },
@@ -6218,7 +6218,7 @@
         {
           "date": "2026-11-26",
           "campaign_id": "120252127072250749",
-          "campaign_name": "менеджер з продаж��в",
+          "campaign_name": "менеджер з продажів",
           "spend": 2.46,
           "impressions": 525,
           "clicks": 34,
@@ -6263,7 +6263,7 @@
         {
           "date": "2026-11-28",
           "campaign_id": "120252047170900749",
-          "campaign_name": "ЛІДИ ТН Форма макс питань ��УРОРТИ",
+          "campaign_name": "ЛІДИ ТН Форма м��кс питань КУРОРТИ",
           "spend": 3.62,
           "impressions": 1512,
           "clicks": 12,
@@ -6281,7 +6281,7 @@
         {
           "date": "2026-11-29",
           "campaign_id": "120252047170900749",
-          "campaign_name": "ЛІДИ ТН Форма макс питань КУРОРТИ",
+          "campaign_name": "ЛІДИ ТН Форма макс пита��ь КУРОРТИ",
           "spend": 0.29,
           "impressions": 101,
           "clicks": 1,
