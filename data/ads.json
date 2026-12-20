@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T06:50:40.934Z",
+  "generated_at": "2026-12-20T07:06:55.802Z",
   "projects": [
     {
       "account_id": "act_1579613729153862",
@@ -3634,7 +3634,7 @@
           "campaign_id": "120249784349800027",
           "campaign_name": "ОН Теплові насоси 04.12",
           "spend": 40.34,
-          "impressions": 10066,
+          "impressions": 10067,
           "clicks": 135,
           "leads": 5
         },
@@ -6065,7 +6065,7 @@
         {
           "date": "2026-11-18",
           "campaign_id": "120251984768110749",
-          "campaign_name": "ЛІДИ ТН ��ВІЗ основний",
+          "campaign_name": "ЛІДИ ТН КВІЗ основний",
           "spend": 4.53,
           "impressions": 1275,
           "clicks": 28,
@@ -6218,7 +6218,7 @@
         {
           "date": "2026-11-26",
           "campaign_id": "120252127072250749",
-          "campaign_name": "менеджер з продажів",
+          "campaign_name": "менеджер з продаж��в",
           "spend": 2.46,
           "impressions": 525,
           "clicks": 34,
@@ -6227,7 +6227,7 @@
         {
           "date": "2026-11-27",
           "campaign_id": "120251996476260749",
-          "campaign_name": "ЛІДИ ТН Фор��а Максим питань",
+          "campaign_name": "ЛІДИ ТН Форма Максим питань",
           "spend": 15.35,
           "impressions": 5602,
           "clicks": 44,
@@ -6263,7 +6263,7 @@
         {
           "date": "2026-11-28",
           "campaign_id": "120252047170900749",
-          "campaign_name": "ЛІДИ ТН Форма макс питань КУРОРТИ",
+          "campaign_name": "ЛІДИ ТН Форма макс питань ��УРОРТИ",
           "spend": 3.62,
           "impressions": 1512,
           "clicks": 12,
@@ -6362,7 +6362,7 @@
         {
           "date": "2026-12-04",
           "campaign_id": "120252255876640749",
-          "campaign_name": "менеджер з продажів н��ві крео",
+          "campaign_name": "менеджер з продажів нові крео",
           "spend": 6.03,
           "impressions": 1479,
           "clicks": 44,
@@ -6616,7 +6616,7 @@
           "campaign_id": "120252331399320749",
           "campaign_name": "менеджер з продажів нові крео перезапуск – копія",
           "spend": 20.59,
-          "impressions": 2807,
+          "impressions": 2808,
           "clicks": 48,
           "leads": 1
         }
