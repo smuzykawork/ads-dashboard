@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T01:27:08.106Z",
+  "generated_at": "2026-12-20T01:49:50.181Z",
   "projects": [
     {
       "account_id": "act_1579613729153862",
@@ -3634,7 +3634,7 @@
           "campaign_id": "120249784349800027",
           "campaign_name": "ОН Теплові насоси 04.12",
           "spend": 40.34,
-          "impressions": 10047,
+          "impressions": 10048,
           "clicks": 135,
           "leads": 5
         },
@@ -6596,7 +6596,7 @@
         {
           "date": "2026-12-17",
           "campaign_id": "120252331399320749",
-          "campaign_name": "менеджер з про��ажів нові крео перезапуск – копія",
+          "campaign_name": "менеджер з продажів нові крео перезапуск – копія",
           "spend": 22.25,
           "impressions": 4281,
           "clicks": 63,
@@ -6616,7 +6616,7 @@
           "campaign_id": "120252331399320749",
           "campaign_name": "менеджер з продажів нові крео перезапуск – копія",
           "spend": 20.59,
-          "impressions": 2802,
+          "impressions": 2803,
           "clicks": 48,
           "leads": 1
         }
