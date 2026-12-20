@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T22:38:34.742Z",
+  "generated_at": "2026-12-20T22:51:55.960Z",
   "projects": [
     {
       "account_id": "act_1579613729153862",
@@ -3606,8 +3606,8 @@
           "date": "2026-12-20",
           "campaign_id": "120249784349800027",
           "campaign_name": "ОН Теплові насоси 04.12",
-          "spend": 45.66,
-          "impressions": 13183,
+          "spend": 45.7,
+          "impressions": 13186,
           "clicks": 174,
           "leads": 6
         },
@@ -5140,7 +5140,7 @@
           "campaign_id": "120247250663800292",
           "campaign_name": "ТГ канал хвац",
           "spend": 8.12,
-          "impressions": 2176,
+          "impressions": 2177,
           "clicks": 33,
           "leads": 2
         }
@@ -5939,7 +5939,7 @@
         {
           "date": "2026-11-06",
           "campaign_id": "120251760159240749",
-          "campaign_name": "ТН Майконд",
+          "campaign_name": "ТН Ма��конд",
           "spend": 23.83,
           "impressions": 6728,
           "clicks": 112,
@@ -5957,7 +5957,7 @@
         {
           "date": "2026-11-08",
           "campaign_id": "120251760159240749",
-          "campaign_name": "ТН Ма��конд",
+          "campaign_name": "ТН Майконд",
           "spend": 16.43,
           "impressions": 2909,
           "clicks": 77,
@@ -6101,7 +6101,7 @@
         {
           "date": "2026-11-22",
           "campaign_id": "120252047170900749",
-          "campaign_name": "ЛІДИ ТН Форма макс пи��ань КУРОРТИ",
+          "campaign_name": "ЛІДИ ТН Форма макс питань КУРОРТИ",
           "spend": 10.99,
           "impressions": 3969,
           "clicks": 66,
@@ -6589,7 +6589,7 @@
           "campaign_id": "120252331399320749",
           "campaign_name": "менеджер з продажів нові крео перезапуск – копія",
           "spend": 20.42,
-          "impressions": 3127,
+          "impressions": 3128,
           "clicks": 33,
           "leads": 1
         }
