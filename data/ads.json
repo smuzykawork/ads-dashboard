@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T18:52:15.321Z",
+  "generated_at": "2026-12-20T19:15:20.295Z",
   "projects": [
     {
       "account_id": "act_1579613729153862",
@@ -3634,7 +3634,7 @@
           "campaign_id": "120249784349800027",
           "campaign_name": "ОН Теплові насоси 04.12",
           "spend": 40.34,
-          "impressions": 10087,
+          "impressions": 10088,
           "clicks": 135,
           "leads": 5
         },
@@ -5165,7 +5165,7 @@
         {
           "date": "2026-12-19",
           "campaign_id": "120247250663800292",
-          "campaign_name": "ТГ канал хвац",
+          "campaign_name": "ТГ к��нал хвац",
           "spend": 6.1,
           "impressions": 1771,
           "clicks": 29,
@@ -5561,7 +5561,7 @@
         {
           "date": "2026-10-08",
           "campaign_id": "120250995433840749",
-          "campaign_name": "БРИГАДИ конткати 14.09",
+          "campaign_name": "��РИГАДИ конткати 14.09",
           "spend": 5.09,
           "impressions": 1213,
           "clicks": 23,
@@ -6074,7 +6074,7 @@
         {
           "date": "2026-11-18",
           "campaign_id": "120251996476260749",
-          "campaign_name": "ЛІДИ ТН Форма Максим питань",
+          "campaign_name": "ЛІДИ ТН Форма Макс��м питань",
           "spend": 2.35,
           "impressions": 572,
           "clicks": 14,
@@ -6119,7 +6119,7 @@
         {
           "date": "2026-11-21",
           "campaign_id": "120252047170900749",
-          "campaign_name": "ЛІДИ ТН Форма макс питань КУРОРТИ",
+          "campaign_name": "ЛІДИ ТН ��орма макс питань КУРОРТИ",
           "spend": 0.64,
           "impressions": 193,
           "clicks": 0,
@@ -6263,7 +6263,7 @@
         {
           "date": "2026-11-28",
           "campaign_id": "120252047170900749",
-          "campaign_name": "ЛІДИ ТН Форма м��кс питань КУРОРТИ",
+          "campaign_name": "ЛІДИ ТН Форма макс питань КУРОРТИ",
           "spend": 3.62,
           "impressions": 1512,
           "clicks": 12,
@@ -6281,7 +6281,7 @@
         {
           "date": "2026-11-29",
           "campaign_id": "120252047170900749",
-          "campaign_name": "ЛІДИ ТН Форма макс пита��ь КУРОРТИ",
+          "campaign_name": "ЛІДИ ТН Форма макс питань КУРОРТИ",
           "spend": 0.29,
           "impressions": 101,
           "clicks": 1,
@@ -6434,7 +6434,7 @@
         {
           "date": "2026-12-09",
           "campaign_id": "120251996476260749",
-          "campaign_name": "ЛІДИ ТН Форма Максим питань",
+          "campaign_name": "ЛІДИ ТН ��орма Максим питань",
           "spend": 6.6,
           "impressions": 2360,
           "clicks": 50,
