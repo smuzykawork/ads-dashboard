@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T22:51:55.960Z",
+  "generated_at": "2026-12-20T23:24:53.960Z",
   "projects": [
     {
       "account_id": "act_1579613729153862",
@@ -3606,8 +3606,8 @@
           "date": "2026-12-20",
           "campaign_id": "120249784349800027",
           "campaign_name": "ОН Теплові насоси 04.12",
-          "spend": 45.7,
-          "impressions": 13186,
+          "spend": 45.8,
+          "impressions": 13190,
           "clicks": 174,
           "leads": 6
         },
@@ -3616,7 +3616,7 @@
           "campaign_id": "120249895684650027",
           "campaign_name": "ОН Проєктування 10.12",
           "spend": 10.57,
-          "impressions": 2586,
+          "impressions": 2587,
           "clicks": 28,
           "leads": 3
         }
@@ -5140,7 +5140,7 @@
           "campaign_id": "120247250663800292",
           "campaign_name": "ТГ канал хвац",
           "spend": 8.12,
-          "impressions": 2177,
+          "impressions": 2179,
           "clicks": 33,
           "leads": 2
         }
@@ -5939,7 +5939,7 @@
         {
           "date": "2026-11-06",
           "campaign_id": "120251760159240749",
-          "campaign_name": "ТН Ма��конд",
+          "campaign_name": "ТН Майконд",
           "spend": 23.83,
           "impressions": 6728,
           "clicks": 112,
@@ -6588,8 +6588,8 @@
           "date": "2026-12-20",
           "campaign_id": "120252331399320749",
           "campaign_name": "менеджер з продажів нові крео перезапуск – копія",
-          "spend": 20.42,
-          "impressions": 3128,
+          "spend": 20.44,
+          "impressions": 3133,
           "clicks": 33,
           "leads": 1
         }
@@ -8658,15 +8658,6 @@
         }
       ],
       "daily": [
-        {
-          "date": "2026-09-21",
-          "campaign_id": "120252681991680392",
-          "campaign_name": "F-Gaz forma Webinar",
-          "spend": 149.7,
-          "impressions": 3923,
-          "clicks": 65,
-          "leads": 5
-        },
         {
           "date": "2026-09-22",
           "campaign_id": "120252681991680392",
