@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T01:49:50.181Z",
+  "generated_at": "2026-12-20T06:50:40.934Z",
   "projects": [
     {
       "account_id": "act_1579613729153862",
@@ -3634,7 +3634,7 @@
           "campaign_id": "120249784349800027",
           "campaign_name": "ОН Теплові насоси 04.12",
           "spend": 40.34,
-          "impressions": 10048,
+          "impressions": 10066,
           "clicks": 135,
           "leads": 5
         },
@@ -3643,7 +3643,7 @@
           "campaign_id": "120249895684650027",
           "campaign_name": "ОН Проєктування 10.12",
           "spend": 8.14,
-          "impressions": 2001,
+          "impressions": 2005,
           "clicks": 34,
           "leads": 1
         }
@@ -5167,7 +5167,7 @@
           "campaign_id": "120247250663800292",
           "campaign_name": "ТГ канал хвац",
           "spend": 6.1,
-          "impressions": 1765,
+          "impressions": 1769,
           "clicks": 29,
           "leads": 2
         }
@@ -6065,7 +6065,7 @@
         {
           "date": "2026-11-18",
           "campaign_id": "120251984768110749",
-          "campaign_name": "ЛІДИ ТН КВІЗ основний",
+          "campaign_name": "ЛІДИ ТН ��ВІЗ основний",
           "spend": 4.53,
           "impressions": 1275,
           "clicks": 28,
@@ -6227,7 +6227,7 @@
         {
           "date": "2026-11-27",
           "campaign_id": "120251996476260749",
-          "campaign_name": "ЛІДИ ТН Форма Максим питань",
+          "campaign_name": "ЛІДИ ТН Фор��а Максим питань",
           "spend": 15.35,
           "impressions": 5602,
           "clicks": 44,
@@ -6362,7 +6362,7 @@
         {
           "date": "2026-12-04",
           "campaign_id": "120252255876640749",
-          "campaign_name": "менеджер з продажів нові крео",
+          "campaign_name": "менеджер з продажів н��ві крео",
           "spend": 6.03,
           "impressions": 1479,
           "clicks": 44,
@@ -6616,7 +6616,7 @@
           "campaign_id": "120252331399320749",
           "campaign_name": "менеджер з продажів нові крео перезапуск – копія",
           "spend": 20.59,
-          "impressions": 2803,
+          "impressions": 2807,
           "clicks": 48,
           "leads": 1
         }
