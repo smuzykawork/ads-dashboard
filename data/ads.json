@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T02:26:14.150Z",
+  "generated_at": "2026-12-21T02:41:30.446Z",
   "projects": [
     {
       "account_id": "act_1579613729153862",
@@ -3607,7 +3607,7 @@
           "campaign_id": "120249784349800027",
           "campaign_name": "ОН Теплові насоси 04.12",
           "spend": 45.8,
-          "impressions": 13196,
+          "impressions": 13197,
           "clicks": 174,
           "leads": 6
         },
@@ -3616,7 +3616,7 @@
           "campaign_id": "120249895684650027",
           "campaign_name": "ОН Проєктування 10.12",
           "spend": 10.65,
-          "impressions": 2594,
+          "impressions": 2595,
           "clicks": 28,
           "leads": 3
         }
