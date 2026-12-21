@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T19:28:57.473Z",
+  "generated_at": "2026-12-21T19:53:03.678Z",
   "projects": [
     {
       "account_id": "act_1579613729153862",
@@ -4895,7 +4895,7 @@
         {
           "date": "2026-11-23",
           "campaign_id": "120247250663800292",
-          "campaign_name": "��Г канал хвац",
+          "campaign_name": "ТГ канал хвац",
           "spend": 7.42,
           "impressions": 2252,
           "clicks": 45,
@@ -4940,7 +4940,7 @@
         {
           "date": "2026-11-28",
           "campaign_id": "120247250663800292",
-          "campaign_name": "ТГ канал хвац",
+          "campaign_name": "ТГ ��анал хвац",
           "spend": 6.63,
           "impressions": 1532,
           "clicks": 35,
@@ -6227,7 +6227,7 @@
         {
           "date": "2026-11-28",
           "campaign_id": "120252047170900749",
-          "campaign_name": "ЛІДИ ТН Форма макс питань КУРОРТИ",
+          "campaign_name": "ЛІДИ ТН Фо��ма макс питань КУРОРТИ",
           "spend": 3.62,
           "impressions": 1512,
           "clicks": 12,
@@ -6380,7 +6380,7 @@
         {
           "date": "2026-12-08",
           "campaign_id": "120252302994730749",
-          "campaign_name": "менеджер з продажів ��ові крео перезапуск",
+          "campaign_name": "менеджер з продажів нові крео перезапуск",
           "spend": 8.8,
           "impressions": 1720,
           "clicks": 46,
@@ -7459,7 +7459,7 @@
         {
           "id": "120254126051200392",
           "name": "BEZPŁATNE SZKOLENIE W WARSZAWIE 09.12",
-          "status": "PAUSED",
+          "status": "ACTIVE",
           "objective": "OUTCOME_LEADS"
         },
         {
