@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T23:15:44.060Z",
+  "generated_at": "2026-12-24T23:39:51.492Z",
   "projects": [
     {
       "account_id": "act_1579613729153862",
@@ -3544,7 +3544,7 @@
           "campaign_id": "120249895684650027",
           "campaign_name": "ОН Проєктування 10.12",
           "spend": 9.78,
-          "impressions": 2997,
+          "impressions": 2998,
           "clicks": 40,
           "leads": 0
         }
@@ -5058,8 +5058,8 @@
           "date": "2026-12-24",
           "campaign_id": "120247250663800292",
           "campaign_name": "ТГ канал хвац",
-          "spend": 6.14,
-          "impressions": 1915,
+          "spend": 6.15,
+          "impressions": 1916,
           "clicks": 37,
           "leads": 1
         }
@@ -6119,7 +6119,7 @@
         {
           "date": "2026-12-01",
           "campaign_id": "120251996476260749",
-          "campaign_name": "��ІДИ ТН Форма Максим питань",
+          "campaign_name": "ЛІДИ ТН Форма Максим питань",
           "spend": 3.89,
           "impressions": 1514,
           "clicks": 38,
@@ -6209,7 +6209,7 @@
         {
           "date": "2026-12-07",
           "campaign_id": "120252302994730749",
-          "campaign_name": "менеджер з ��родажів нові крео перезапуск",
+          "campaign_name": "менеджер з продажів нові крео перезапуск",
           "spend": 5.93,
           "impressions": 1286,
           "clicks": 40,
@@ -6472,7 +6472,7 @@
           "campaign_id": "120251996476260749",
           "campaign_name": "ЛІДИ ТН Форма Максим питань",
           "spend": 23.26,
-          "impressions": 11461,
+          "impressions": 11468,
           "clicks": 165,
           "leads": 8
         }
@@ -9886,8 +9886,8 @@
           "date": "2026-12-24",
           "campaign_id": "120254126051200392",
           "campaign_name": "BEZPŁATNE SZKOLENIE W WARSZAWIE 09.12",
-          "spend": 68.92,
-          "impressions": 3511,
+          "spend": 70.96,
+          "impressions": 3523,
           "clicks": 50,
           "leads": 4
         }
