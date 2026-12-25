@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T17:56:51.516Z",
+  "generated_at": "2026-12-25T20:44:30.795Z",
   "projects": [
     {
       "account_id": "act_1579613729153862",
@@ -6146,7 +6146,7 @@
         {
           "date": "2026-12-03",
           "campaign_id": "120251996476260749",
-          "campaign_name": "ЛІДИ ТН Форма Мак��им питань",
+          "campaign_name": "ЛІДИ ТН Форма Максим питань",
           "spend": 3.59,
           "impressions": 1481,
           "clicks": 45,
@@ -6416,7 +6416,7 @@
         {
           "date": "2026-12-18",
           "campaign_id": "120252331399320749",
-          "campaign_name": "менеджер з продажів нові крео перезапуск – копія",
+          "campaign_name": "менеджер з продажів нові крео перезапуск �� копія",
           "spend": 19.05,
           "impressions": 2538,
           "clicks": 33,
@@ -6471,8 +6471,8 @@
           "date": "2026-12-24",
           "campaign_id": "120251996476260749",
           "campaign_name": "ЛІДИ ТН Форма Максим питань",
-          "spend": 23.64,
-          "impressions": 11606,
+          "spend": 23.65,
+          "impressions": 11607,
           "clicks": 169,
           "leads": 8
         }
@@ -9886,8 +9886,8 @@
           "date": "2026-12-24",
           "campaign_id": "120254126051200392",
           "campaign_name": "BEZPŁATNE SZKOLENIE W WARSZAWIE 09.12",
-          "spend": 71.83,
-          "impressions": 3585,
+          "spend": 71.85,
+          "impressions": 3588,
           "clicks": 51,
           "leads": 4
         }
