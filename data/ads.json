@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T02:59:48.477Z",
+  "generated_at": "2026-12-25T03:23:26.568Z",
   "projects": [
     {
       "account_id": "act_1579613729153862",
@@ -6020,7 +6020,7 @@
         {
           "date": "2026-11-26",
           "campaign_id": "120252047170900749",
-          "campaign_name": "ЛІДИ ТН Форма макс питань КУРОРТИ",
+          "campaign_name": "ЛІДИ ТН Форма макс питань КУРОРТ��",
           "spend": 3.59,
           "impressions": 1997,
           "clicks": 7,
@@ -6472,7 +6472,7 @@
           "campaign_id": "120251996476260749",
           "campaign_name": "ЛІДИ ТН Форма Максим питань",
           "spend": 23.42,
-          "impressions": 11503,
+          "impressions": 11504,
           "clicks": 165,
           "leads": 8
         }
@@ -9887,7 +9887,7 @@
           "campaign_id": "120254126051200392",
           "campaign_name": "BEZPŁATNE SZKOLENIE W WARSZAWIE 09.12",
           "spend": 71.38,
-          "impressions": 3558,
+          "impressions": 3559,
           "clicks": 51,
           "leads": 4
         }
