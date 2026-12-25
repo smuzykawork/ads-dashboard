@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T10:17:10.604Z",
+  "generated_at": "2026-12-25T11:07:13.273Z",
   "projects": [
     {
       "account_id": "act_1579613729153862",
@@ -3544,7 +3544,7 @@
           "campaign_id": "120249895684650027",
           "campaign_name": "ОН Проєктування 10.12",
           "spend": 9.82,
-          "impressions": 3016,
+          "impressions": 3018,
           "clicks": 40,
           "leads": 0
         }
@@ -4805,7 +4805,7 @@
         {
           "date": "2026-11-26",
           "campaign_id": "120247250663800292",
-          "campaign_name": "Т�� канал хвац",
+          "campaign_name": "ТГ канал хвац",
           "spend": 7.21,
           "impressions": 2025,
           "clicks": 23,
@@ -4967,7 +4967,7 @@
         {
           "date": "2026-12-14",
           "campaign_id": "120247250663800292",
-          "campaign_name": "ТГ кан��л хвац",
+          "campaign_name": "ТГ канал хвац",
           "spend": 5.44,
           "impressions": 2059,
           "clicks": 33,
@@ -5858,7 +5858,7 @@
         {
           "date": "2026-11-15",
           "campaign_id": "120251945894180749",
-          "campaign_name": "Бриг��ди Форма 8 питань",
+          "campaign_name": "Бригади Форма 8 питань",
           "spend": 5.71,
           "impressions": 1413,
           "clicks": 12,
@@ -5930,7 +5930,7 @@
         {
           "date": "2026-11-21",
           "campaign_id": "120252047170900749",
-          "campaign_name": "ЛІДИ ТН Форма макс питань КУРОР��И",
+          "campaign_name": "ЛІДИ ТН Форма макс питань КУРОРТИ",
           "spend": 0.64,
           "impressions": 193,
           "clicks": 0,
@@ -5993,7 +5993,7 @@
         {
           "date": "2026-11-25",
           "campaign_id": "120251996476260749",
-          "campaign_name": "ЛІДИ ТН Форма Максим питань",
+          "campaign_name": "ЛІДИ ТН Форма М��ксим питань",
           "spend": 8.06,
           "impressions": 3054,
           "clicks": 39,
@@ -6047,7 +6047,7 @@
         {
           "date": "2026-11-27",
           "campaign_id": "120252047170900749",
-          "campaign_name": "ЛІДИ ТН Форма макс питань КУРОРТИ",
+          "campaign_name": "ЛІДИ ТН Ф��рма макс питань КУРОРТИ",
           "spend": 1.56,
           "impressions": 697,
           "clicks": 4,
@@ -6209,7 +6209,7 @@
         {
           "date": "2026-12-07",
           "campaign_id": "120252302994730749",
-          "campaign_name": "менеджер з прода��ів нові крео перезапуск",
+          "campaign_name": "менеджер з продажів нові крео перезапуск",
           "spend": 5.93,
           "impressions": 1286,
           "clicks": 40,
@@ -6218,7 +6218,7 @@
         {
           "date": "2026-12-08",
           "campaign_id": "120252255876640749",
-          "campaign_name": "менеджер з продажів нові крео",
+          "campaign_name": "менеджер з продаж��в нові крео",
           "spend": 0,
           "impressions": 0,
           "clicks": 0,
@@ -6471,8 +6471,8 @@
           "date": "2026-12-24",
           "campaign_id": "120251996476260749",
           "campaign_name": "ЛІДИ ТН Форма Максим питань",
-          "spend": 23.57,
-          "impressions": 11587,
+          "spend": 23.58,
+          "impressions": 11595,
           "clicks": 169,
           "leads": 8
         }
@@ -9887,7 +9887,7 @@
           "campaign_id": "120254126051200392",
           "campaign_name": "BEZPŁATNE SZKOLENIE W WARSZAWIE 09.12",
           "spend": 71.66,
-          "impressions": 3578,
+          "impressions": 3579,
           "clicks": 51,
           "leads": 4
         }
