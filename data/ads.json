@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T14:59:14.230Z",
+  "generated_at": "2026-12-25T17:39:27.941Z",
   "projects": [
     {
       "account_id": "act_1579613729153862",
@@ -4292,7 +4292,7 @@
         {
           "date": "2026-09-28",
           "campaign_id": "120246978949550292",
-          "campaign_name": "Пошук співпр��ці ОВІК (Проєктант)",
+          "campaign_name": "Пошук співпраці ОВІК (Проєктант)",
           "spend": 3.62,
           "impressions": 605,
           "clicks": 12,
@@ -4886,7 +4886,7 @@
         {
           "date": "2026-12-05",
           "campaign_id": "120247250663800292",
-          "campaign_name": "ТГ канал хв��ц",
+          "campaign_name": "ТГ канал хвац",
           "spend": 5.73,
           "impressions": 1769,
           "clicks": 39,
@@ -5059,7 +5059,7 @@
           "campaign_id": "120247250663800292",
           "campaign_name": "ТГ канал хвац",
           "spend": 6.18,
-          "impressions": 1926,
+          "impressions": 1927,
           "clicks": 37,
           "leads": 1
         }
@@ -6471,8 +6471,8 @@
           "date": "2026-12-24",
           "campaign_id": "120251996476260749",
           "campaign_name": "ЛІДИ ТН Форма Максим питань",
-          "spend": 23.61,
-          "impressions": 11603,
+          "spend": 23.64,
+          "impressions": 11606,
           "clicks": 169,
           "leads": 8
         }
@@ -9886,8 +9886,8 @@
           "date": "2026-12-24",
           "campaign_id": "120254126051200392",
           "campaign_name": "BEZPŁATNE SZKOLENIE W WARSZAWIE 09.12",
-          "spend": 71.82,
-          "impressions": 3584,
+          "spend": 71.83,
+          "impressions": 3585,
           "clicks": 51,
           "leads": 4
         }
