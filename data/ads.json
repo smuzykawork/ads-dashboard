@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T08:53:26.610Z",
+  "generated_at": "2026-12-26T09:44:47.834Z",
   "projects": [
     {
       "account_id": "act_1579613729153862",
@@ -3544,7 +3544,7 @@
           "campaign_id": "120249895684650027",
           "campaign_name": "ОН Проєктування 10.12",
           "spend": 9.98,
-          "impressions": 3382,
+          "impressions": 3383,
           "clicks": 32,
           "leads": 0
         }
@@ -4283,7 +4283,7 @@
         {
           "date": "2026-09-29",
           "campaign_id": "120246978949550292",
-          "campaign_name": "Пошук співпраці ОВІК (Проєктант)",
+          "campaign_name": "Пошук співпраці ОВІК (Проєкта��т)",
           "spend": 7.53,
           "impressions": 1050,
           "clicks": 15,
@@ -4301,7 +4301,7 @@
         {
           "date": "2026-10-01",
           "campaign_id": "120246978949550292",
-          "campaign_name": "Пошук співпраці О��ІК (Проєктант)",
+          "campaign_name": "Пошук співпраці ОВІК (Проєктант)",
           "spend": 11.81,
           "impressions": 1546,
           "clicks": 20,
@@ -5894,7 +5894,7 @@
         {
           "date": "2026-11-21",
           "campaign_id": "120251996476260749",
-          "campaign_name": "ЛІДИ ТН Форма Максим п��тань",
+          "campaign_name": "ЛІДИ ТН Форма Максим питань",
           "spend": 19.56,
           "impressions": 7539,
           "clicks": 219,
@@ -5912,7 +5912,7 @@
         {
           "date": "2026-11-22",
           "campaign_id": "120251996476260749",
-          "campaign_name": "ЛІДИ ТН Форма Максим пит��нь",
+          "campaign_name": "ЛІДИ ТН Форма Максим питань",
           "spend": 11.24,
           "impressions": 3815,
           "clicks": 94,
@@ -6371,7 +6371,7 @@
         {
           "date": "2026-12-17",
           "campaign_id": "120251996476260749",
-          "campaign_name": "ЛІДИ ТН Форма Ма��сим питань",
+          "campaign_name": "ЛІДИ ТН Форма Максим питань",
           "spend": 9.79,
           "impressions": 6051,
           "clicks": 99,
@@ -6380,7 +6380,7 @@
         {
           "date": "2026-12-17",
           "campaign_id": "120252331399320749",
-          "campaign_name": "менеджер з продажів нові крео перезапуск – копія",
+          "campaign_name": "��енеджер з продажів нові крео перезапуск – копія",
           "spend": 22.25,
           "impressions": 4281,
           "clicks": 63,
@@ -9877,8 +9877,8 @@
           "date": "2026-12-25",
           "campaign_id": "120254126051200392",
           "campaign_name": "BEZPŁATNE SZKOLENIE W WARSZAWIE 09.12",
-          "spend": 93.82,
-          "impressions": 5490,
+          "spend": 93.92,
+          "impressions": 5494,
           "clicks": 78,
           "leads": 9
         }
