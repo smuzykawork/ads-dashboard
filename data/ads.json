@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T10:38:14.892Z",
+  "generated_at": "2026-12-26T15:48:35.072Z",
   "projects": [
     {
       "account_id": "act_1579613729153862",
@@ -3544,7 +3544,7 @@
           "campaign_id": "120249895684650027",
           "campaign_name": "ОН Проєктування 10.12",
           "spend": 9.98,
-          "impressions": 3386,
+          "impressions": 3389,
           "clicks": 32,
           "leads": 0
         }
@@ -4301,7 +4301,7 @@
         {
           "date": "2026-10-01",
           "campaign_id": "120246978949550292",
-          "campaign_name": "Пошук співпраці ОВ��К (Проєктант)",
+          "campaign_name": "Пошук співпраці ОВІК (Проєктант)",
           "spend": 11.81,
           "impressions": 1546,
           "clicks": 20,
@@ -6155,7 +6155,7 @@
         {
           "date": "2026-12-05",
           "campaign_id": "120252255876640749",
-          "campaign_name": "менеджер з прода��ів нові крео",
+          "campaign_name": "менеджер з продажів нові крео",
           "spend": 11.03,
           "impressions": 3047,
           "clicks": 83,
@@ -6326,7 +6326,7 @@
         {
           "date": "2026-12-14",
           "campaign_id": "120252331399320749",
-          "campaign_name": "менедже�� з продажів нові крео перезапуск – копія",
+          "campaign_name": "менеджер з продажів нові крео перезапуск – копія",
           "spend": 18.25,
           "impressions": 3680,
           "clicks": 77,
@@ -6454,7 +6454,7 @@
           "campaign_id": "120251996476260749",
           "campaign_name": "ЛІДИ ТН Форма Максим питань",
           "spend": 9.89,
-          "impressions": 4019,
+          "impressions": 4021,
           "clicks": 58,
           "leads": 6
         }
@@ -9877,8 +9877,8 @@
           "date": "2026-12-25",
           "campaign_id": "120254126051200392",
           "campaign_name": "BEZPŁATNE SZKOLENIE W WARSZAWIE 09.12",
-          "spend": 93.94,
-          "impressions": 5497,
+          "spend": 94.07,
+          "impressions": 5506,
           "clicks": 78,
           "leads": 9
         }
