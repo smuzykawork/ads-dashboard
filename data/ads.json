@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T19:38:34.116Z",
+  "generated_at": "2026-12-27T23:05:31.720Z",
   "projects": [
     {
       "account_id": "act_1579613729153862",
@@ -1208,24 +1208,6 @@
         }
       ],
       "daily": [
-        {
-          "date": "2026-09-28",
-          "campaign_id": "120248578662700027",
-          "campaign_name": "Курс ОФ Теплові насоси 21.09",
-          "spend": 4.9,
-          "impressions": 1253,
-          "clicks": 20,
-          "leads": 1
-        },
-        {
-          "date": "2026-09-28",
-          "campaign_id": "120248690631950027",
-          "campaign_name": "ОН Теплові насоси 28.09",
-          "spend": 2.13,
-          "impressions": 561,
-          "clicks": 8,
-          "leads": 1
-        },
         {
           "date": "2026-09-29",
           "campaign_id": "120248578662700027",
@@ -3544,9 +3526,18 @@
           "campaign_id": "120249895684650027",
           "campaign_name": "ОН Проєктування 10.12",
           "spend": 8.96,
-          "impressions": 3412,
+          "impressions": 3413,
           "clicks": 41,
           "leads": 2
+        },
+        {
+          "date": "2026-12-27",
+          "campaign_id": "120249895684650027",
+          "campaign_name": "ОН Проєктування 10.12",
+          "spend": 10.36,
+          "impressions": 3510,
+          "clicks": 43,
+          "leads": 0
         }
       ]
     },
@@ -4253,15 +4244,6 @@
         }
       ],
       "daily": [
-        {
-          "date": "2026-09-28",
-          "campaign_id": "120246978949550292",
-          "campaign_name": "Пошук співпраці ОВІК (Проєктант)",
-          "spend": 3.62,
-          "impressions": 605,
-          "clicks": 12,
-          "leads": 0
-        },
         {
           "date": "2026-09-29",
           "campaign_id": "120246978949550292",
@@ -4976,7 +4958,7 @@
         {
           "date": "2026-12-19",
           "campaign_id": "120247250663800292",
-          "campaign_name": "ТГ канал хвац",
+          "campaign_name": "ТГ канал ��вац",
           "spend": 6.1,
           "impressions": 1771,
           "clicks": 29,
@@ -5044,6 +5026,15 @@
           "impressions": 2156,
           "clicks": 52,
           "leads": 4
+        },
+        {
+          "date": "2026-12-27",
+          "campaign_id": "120247250663800292",
+          "campaign_name": "ТГ канал хвац",
+          "spend": 8.43,
+          "impressions": 2960,
+          "clicks": 57,
+          "leads": 6
         }
       ]
     },
@@ -5216,24 +5207,6 @@
         }
       ],
       "daily": [
-        {
-          "date": "2026-09-28",
-          "campaign_id": "120250995433840749",
-          "campaign_name": "БРИГАДИ конткати 14.09",
-          "spend": 13.46,
-          "impressions": 3151,
-          "clicks": 43,
-          "leads": 3
-        },
-        {
-          "date": "2026-09-28",
-          "campaign_id": "120251126564730749",
-          "campaign_name": "Вебінар курс майконд 30.09",
-          "spend": 6.14,
-          "impressions": 1060,
-          "clicks": 21,
-          "leads": 2
-        },
         {
           "date": "2026-09-29",
           "campaign_id": "120250995433840749",
@@ -6200,7 +6173,7 @@
         {
           "date": "2026-12-09",
           "campaign_id": "120252255876640749",
-          "campaign_name": "менеджер з продажів нові крео",
+          "campaign_name": "мен��джер з продажів нові крео",
           "spend": 0,
           "impressions": 0,
           "clicks": 0,
@@ -9881,6 +9854,15 @@
           "impressions": 5030,
           "clicks": 75,
           "leads": 5
+        },
+        {
+          "date": "2026-12-27",
+          "campaign_id": "120254126051200392",
+          "campaign_name": "BEZPŁATNE SZKOLENIE W WARSZAWIE 09.12",
+          "spend": 72.48,
+          "impressions": 4951,
+          "clicks": 82,
+          "leads": 4
         }
       ]
     }
