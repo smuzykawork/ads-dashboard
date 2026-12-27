@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T00:36:19.775Z",
+  "generated_at": "2026-12-27T06:15:40.697Z",
   "projects": [
     {
       "account_id": "act_1579613729153862",
@@ -3544,7 +3544,7 @@
           "campaign_id": "120249895684650027",
           "campaign_name": "ОН Проєктування 10.12",
           "spend": 8.96,
-          "impressions": 3401,
+          "impressions": 3404,
           "clicks": 41,
           "leads": 2
         }
@@ -4553,7 +4553,7 @@
         {
           "date": "2026-11-03",
           "campaign_id": "120247250663800292",
-          "campaign_name": "ТГ канал хвац",
+          "campaign_name": "ТГ канал хв��ц",
           "spend": 7.99,
           "impressions": 3114,
           "clicks": 39,
@@ -5041,7 +5041,7 @@
           "campaign_id": "120247250663800292",
           "campaign_name": "ТГ канал хвац",
           "spend": 5.86,
-          "impressions": 2152,
+          "impressions": 2153,
           "clicks": 52,
           "leads": 4
         }
@@ -5723,7 +5723,7 @@
         {
           "date": "2026-11-05",
           "campaign_id": "120251775841440749",
-          "campaign_name": "ТН Майконд Форрма",
+          "campaign_name": "ТН ��айконд Форрма",
           "spend": 16.53,
           "impressions": 5594,
           "clicks": 89,
@@ -5840,7 +5840,7 @@
         {
           "date": "2026-11-19",
           "campaign_id": "120251984768110749",
-          "campaign_name": "ЛІДИ ТН КВІЗ основний",
+          "campaign_name": "ЛІДИ ТН ��ВІЗ основний",
           "spend": 4.37,
           "impressions": 554,
           "clicks": 13,
@@ -6254,7 +6254,7 @@
         {
           "date": "2026-12-12",
           "campaign_id": "120251996476260749",
-          "campaign_name": "ЛІДИ ТН Форма Максим питань",
+          "campaign_name": "ЛІДИ ТН Ф��рма Максим питань",
           "spend": 7.5,
           "impressions": 3365,
           "clicks": 75,
@@ -9878,7 +9878,7 @@
           "campaign_id": "120254126051200392",
           "campaign_name": "BEZPŁATNE SZKOLENIE W WARSZAWIE 09.12",
           "spend": 72.99,
-          "impressions": 5014,
+          "impressions": 5017,
           "clicks": 75,
           "leads": 5
         }
