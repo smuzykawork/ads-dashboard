@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T13:59:10.545Z",
+  "generated_at": "2026-12-29T17:08:26.053Z",
   "projects": [
     {
       "account_id": "act_1579613729153862",
@@ -3525,8 +3525,8 @@
           "date": "2026-12-28",
           "campaign_id": "120249895684650027",
           "campaign_name": "ОН Проєктування 10.12",
-          "spend": 10.22,
-          "impressions": 4169,
+          "spend": 10.23,
+          "impressions": 4171,
           "clicks": 46,
           "leads": 2
         }
@@ -4535,7 +4535,7 @@
         {
           "date": "2026-11-05",
           "campaign_id": "120247250663800292",
-          "campaign_name": "ТГ канал хвац",
+          "campaign_name": "��Г канал хвац",
           "spend": 8.25,
           "impressions": 2907,
           "clicks": 41,
@@ -4949,7 +4949,7 @@
         {
           "date": "2026-12-20",
           "campaign_id": "120247250663800292",
-          "campaign_name": "ТГ канал хвац",
+          "campaign_name": "ТГ к��нал хвац",
           "spend": 8.31,
           "impressions": 2194,
           "clicks": 33,
@@ -5023,7 +5023,7 @@
           "campaign_id": "120247250663800292",
           "campaign_name": "ТГ канал хвац",
           "spend": 7.32,
-          "impressions": 2968,
+          "impressions": 2969,
           "clicks": 42,
           "leads": 3
         }
@@ -5561,7 +5561,7 @@
         {
           "date": "2026-10-27",
           "campaign_id": "120250995433840749",
-          "campaign_name": "БРИГАДИ ко��ткати 14.09",
+          "campaign_name": "БРИГАДИ конткати 14.09",
           "spend": 4.64,
           "impressions": 991,
           "clicks": 9,
@@ -5867,7 +5867,7 @@
         {
           "date": "2026-11-23",
           "campaign_id": "120252047170900749",
-          "campaign_name": "��ІДИ ТН Форма макс питань КУРОРТИ",
+          "campaign_name": "ЛІДИ ТН Форма макс питань КУРОРТИ",
           "spend": 7.55,
           "impressions": 3789,
           "clicks": 41,
@@ -9841,8 +9841,8 @@
           "date": "2026-12-27",
           "campaign_id": "120254126051200392",
           "campaign_name": "BEZPŁATNE SZKOLENIE W WARSZAWIE 09.12",
-          "spend": 72.96,
-          "impressions": 4999,
+          "spend": 72.97,
+          "impressions": 5000,
           "clicks": 82,
           "leads": 4
         },
@@ -9850,8 +9850,8 @@
           "date": "2026-12-28",
           "campaign_id": "120254126051200392",
           "campaign_name": "BEZPŁATNE SZKOLENIE W WARSZAWIE 09.12",
-          "spend": 59.33,
-          "impressions": 3968,
+          "spend": 59.36,
+          "impressions": 3970,
           "clicks": 69,
           "leads": 5
         }
