@@ -1,11 +1,17 @@
 {
-  "generated_at": "2026-12-29T17:08:26.053Z",
+  "generated_at": "2026-12-29T21:25:39.453Z",
   "projects": [
     {
       "account_id": "act_1579613729153862",
       "name": "Academy Aclima",
       "currency": "USD",
       "campaigns": [
+        {
+          "id": "120250160657090027",
+          "name": "ОН Теплові насоси 23.12 – копія",
+          "status": "ACTIVE",
+          "objective": "OUTCOME_LEADS"
+        },
         {
           "id": "120250082462110027",
           "name": "ОН Теплові насоси 23.12",
@@ -1199,12 +1205,6 @@
           "name": "LH|LeadWeb|ВебінарПТМСС",
           "status": "PAUSED",
           "objective": "OUTCOME_LEADS"
-        },
-        {
-          "id": "120213675779100027",
-          "name": "LH|Traffic|TG",
-          "status": "PAUSED",
-          "objective": "OUTCOME_TRAFFIC"
         }
       ],
       "daily": [
@@ -3526,7 +3526,7 @@
           "campaign_id": "120249895684650027",
           "campaign_name": "ОН Проєктування 10.12",
           "spend": 10.23,
-          "impressions": 4171,
+          "impressions": 4172,
           "clicks": 46,
           "leads": 2
         }
@@ -4535,7 +4535,7 @@
         {
           "date": "2026-11-05",
           "campaign_id": "120247250663800292",
-          "campaign_name": "��Г канал хвац",
+          "campaign_name": "ТГ канал хвац",
           "spend": 8.25,
           "impressions": 2907,
           "clicks": 41,
@@ -4949,7 +4949,7 @@
         {
           "date": "2026-12-20",
           "campaign_id": "120247250663800292",
-          "campaign_name": "ТГ к��нал хвац",
+          "campaign_name": "ТГ канал хвац",
           "spend": 8.31,
           "impressions": 2194,
           "clicks": 33,
@@ -5034,6 +5034,12 @@
       "name": "MyCond UA",
       "currency": "USD",
       "campaigns": [
+        {
+          "id": "120252643942000749",
+          "name": "Допис: \"Цю ратушу в Цюриху 63 роки гріла холодна річка.\"",
+          "status": "ACTIVE",
+          "objective": "OUTCOME_ENGAGEMENT"
+        },
         {
           "id": "120252331399320749",
           "name": "менеджер з продажів нові крео перезапуск – копія",
@@ -5291,7 +5297,7 @@
         {
           "date": "2026-10-09",
           "campaign_id": "120250995433840749",
-          "campaign_name": "БРИГАДИ конткати 14.09",
+          "campaign_name": "БРИГАД�� конткати 14.09",
           "spend": 4.86,
           "impressions": 1028,
           "clicks": 15,
