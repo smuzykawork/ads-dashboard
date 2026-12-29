@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T04:58:01.535Z",
+  "generated_at": "2026-12-29T08:11:09.514Z",
   "projects": [
     {
       "account_id": "act_1579613729153862",
@@ -3526,7 +3526,7 @@
           "campaign_id": "120249895684650027",
           "campaign_name": "ОН Проєктування 10.12",
           "spend": 10.21,
-          "impressions": 4155,
+          "impressions": 4162,
           "clicks": 46,
           "leads": 2
         }
@@ -4535,7 +4535,7 @@
         {
           "date": "2026-11-05",
           "campaign_id": "120247250663800292",
-          "campaign_name": "��Г канал хвац",
+          "campaign_name": "ТГ канал хвац",
           "spend": 8.25,
           "impressions": 2907,
           "clicks": 41,
@@ -4949,7 +4949,7 @@
         {
           "date": "2026-12-20",
           "campaign_id": "120247250663800292",
-          "campaign_name": "ТГ канал хвац",
+          "campaign_name": "ТГ к��нал хвац",
           "spend": 8.31,
           "impressions": 2194,
           "clicks": 33,
@@ -5022,8 +5022,8 @@
           "date": "2026-12-28",
           "campaign_id": "120247250663800292",
           "campaign_name": "ТГ канал хвац",
-          "spend": 7.3,
-          "impressions": 2952,
+          "spend": 7.31,
+          "impressions": 2964,
           "clicks": 42,
           "leads": 3
         }
@@ -5597,7 +5597,7 @@
         {
           "date": "2026-10-31",
           "campaign_id": "120250995433840749",
-          "campaign_name": "БРИГАДИ конткати 14.09",
+          "campaign_name": "БРИГАДИ ко��ткати 14.09",
           "spend": 4.41,
           "impressions": 1249,
           "clicks": 19,
@@ -6128,7 +6128,7 @@
         {
           "date": "2026-12-08",
           "campaign_id": "120252302994730749",
-          "campaign_name": "менеджер з продажів н��ві крео перезапуск",
+          "campaign_name": "менеджер з продажів нові крео перезапуск",
           "spend": 8.8,
           "impressions": 1720,
           "clicks": 46,
@@ -6371,7 +6371,7 @@
         {
           "date": "2026-12-24",
           "campaign_id": "120251996476260749",
-          "campaign_name": "ЛІ��И ТН Форма Максим питань",
+          "campaign_name": "ЛІДИ ТН Форма Максим питань",
           "spend": 23.65,
           "impressions": 11608,
           "clicks": 169,
@@ -9850,8 +9850,8 @@
           "date": "2026-12-28",
           "campaign_id": "120254126051200392",
           "campaign_name": "BEZPŁATNE SZKOLENIE W WARSZAWIE 09.12",
-          "spend": 59.13,
-          "impressions": 3939,
+          "spend": 59.25,
+          "impressions": 3957,
           "clicks": 69,
           "leads": 5
         }
