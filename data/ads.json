@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T14:05:51.486Z",
+  "generated_at": "2026-12-30T17:52:21.898Z",
   "projects": [
     {
       "account_id": "act_1579613729153862",
@@ -3508,7 +3508,7 @@
           "campaign_id": "120249895684650027",
           "campaign_name": "ОН Проєктування 10.12",
           "spend": 9.93,
-          "impressions": 3883,
+          "impressions": 3885,
           "clicks": 43,
           "leads": 2
         },
@@ -4256,7 +4256,7 @@
         {
           "date": "2026-10-13",
           "campaign_id": "120247250663800292",
-          "campaign_name": "ТГ канал хвац",
+          "campaign_name": "ТГ канал хва��",
           "spend": 10.25,
           "impressions": 2723,
           "clicks": 145,
@@ -5014,7 +5014,7 @@
           "campaign_id": "120247250663800292",
           "campaign_name": "ТГ канал хвац",
           "spend": 6.35,
-          "impressions": 2307,
+          "impressions": 2308,
           "clicks": 27,
           "leads": 2
         }
@@ -5990,7 +5990,7 @@
         {
           "date": "2026-11-30",
           "campaign_id": "120251996476260749",
-          "campaign_name": "ЛІДИ ТН Форма Максим питань",
+          "campaign_name": "ЛІДИ ��Н Форма Максим питань",
           "spend": 5.15,
           "impressions": 1869,
           "clicks": 35,
@@ -6269,7 +6269,7 @@
         {
           "date": "2026-12-16",
           "campaign_id": "120251996476260749",
-          "campaign_name": "ЛІДИ ТН Форма Максим питань",
+          "campaign_name": "ЛІДИ Т�� Форма Максим питань",
           "spend": 7.2,
           "impressions": 4078,
           "clicks": 95,
@@ -6359,7 +6359,7 @@
         {
           "date": "2026-12-24",
           "campaign_id": "120251996476260749",
-          "campaign_name": "ЛІДИ ТН Форма Максим питан��",
+          "campaign_name": "ЛІДИ ТН Форма Максим питань",
           "spend": 23.65,
           "impressions": 11608,
           "clicks": 169,
@@ -9847,8 +9847,8 @@
           "date": "2026-12-29",
           "campaign_id": "120254126051200392",
           "campaign_name": "BEZPŁATNE SZKOLENIE W WARSZAWIE 09.12",
-          "spend": 59.12,
-          "impressions": 4026,
+          "spend": 59.13,
+          "impressions": 4027,
           "clicks": 59,
           "leads": 3
         }
