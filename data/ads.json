@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T02:15:13.453Z",
+  "generated_at": "2026-12-30T06:02:50.152Z",
   "projects": [
     {
       "account_id": "act_1579613729153862",
@@ -3508,7 +3508,7 @@
           "campaign_id": "120249895684650027",
           "campaign_name": "ОН Проєктування 10.12",
           "spend": 9.87,
-          "impressions": 3862,
+          "impressions": 3872,
           "clicks": 43,
           "leads": 2
         },
@@ -3516,8 +3516,8 @@
           "date": "2026-12-29",
           "campaign_id": "120250160657090027",
           "campaign_name": "ОН Теплові насоси 23.12 – копія",
-          "spend": 4.29,
-          "impressions": 1962,
+          "spend": 4.31,
+          "impressions": 1975,
           "clicks": 14,
           "leads": 0
         }
@@ -5013,8 +5013,8 @@
           "date": "2026-12-29",
           "campaign_id": "120247250663800292",
           "campaign_name": "ТГ канал хвац",
-          "spend": 6.33,
-          "impressions": 2288,
+          "spend": 6.35,
+          "impressions": 2299,
           "clicks": 27,
           "leads": 2
         }
@@ -6269,7 +6269,7 @@
         {
           "date": "2026-12-16",
           "campaign_id": "120251996476260749",
-          "campaign_name": "ЛІДИ ТН Форма Максим питань",
+          "campaign_name": "ЛІДИ ТН Форма Максим пита��ь",
           "spend": 7.2,
           "impressions": 4078,
           "clicks": 95,
@@ -6359,7 +6359,7 @@
         {
           "date": "2026-12-24",
           "campaign_id": "120251996476260749",
-          "campaign_name": "ЛІДИ ТН Форма Максим питан��",
+          "campaign_name": "ЛІДИ ТН Форма Максим питань",
           "spend": 23.65,
           "impressions": 11608,
           "clicks": 169,
@@ -9847,8 +9847,8 @@
           "date": "2026-12-29",
           "campaign_id": "120254126051200392",
           "campaign_name": "BEZPŁATNE SZKOLENIE W WARSZAWIE 09.12",
-          "spend": 58.82,
-          "impressions": 3994,
+          "spend": 58.98,
+          "impressions": 4006,
           "clicks": 59,
           "leads": 3
         }
