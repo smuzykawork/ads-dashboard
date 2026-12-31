@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T17:50:33.400Z",
+  "generated_at": "2026-12-31T21:34:27.693Z",
   "projects": [
     {
       "account_id": "act_1579613729153862",
@@ -3481,7 +3481,7 @@
           "campaign_id": "120249895684650027",
           "campaign_name": "ОН Проєктування 10.12",
           "spend": 9.99,
-          "impressions": 3886,
+          "impressions": 3887,
           "clicks": 32,
           "leads": 0
         },
@@ -4877,7 +4877,7 @@
         {
           "date": "2026-12-18",
           "campaign_id": "120247250663800292",
-          "campaign_name": "��Г канал хвац",
+          "campaign_name": "ТГ канал хвац",
           "spend": 7.27,
           "impressions": 1829,
           "clicks": 41,
@@ -5315,7 +5315,7 @@
         {
           "date": "2026-10-13",
           "campaign_id": "120250995433840749",
-          "campaign_name": "БРИГАДИ конткати 14.09",
+          "campaign_name": "БРИГ��ДИ конткати 14.09",
           "spend": 5.02,
           "impressions": 1424,
           "clicks": 16,
@@ -5612,7 +5612,7 @@
         {
           "date": "2026-11-04",
           "campaign_id": "120251775841440749",
-          "campaign_name": "ТН Майконд Ф��ррма",
+          "campaign_name": "ТН Майконд Форрма",
           "spend": 2.98,
           "impressions": 624,
           "clicks": 7,
@@ -6206,7 +6206,7 @@
         {
           "date": "2026-12-14",
           "campaign_id": "120252331399320749",
-          "campaign_name": "менеджер з продажів нові крео перезапуск – к��пія",
+          "campaign_name": "менеджер з продажів нові крео перезапуск – копія",
           "spend": 18.25,
           "impressions": 3680,
           "clicks": 77,
@@ -9820,8 +9820,8 @@
           "date": "2026-12-30",
           "campaign_id": "120254126051200392",
           "campaign_name": "BEZPŁATNE SZKOLENIE W WARSZAWIE 09.12",
-          "spend": 52.49,
-          "impressions": 3174,
+          "spend": 52.51,
+          "impressions": 3175,
           "clicks": 51,
           "leads": 2
         }
