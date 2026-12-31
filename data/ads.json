@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T15:46:02.032Z",
+  "generated_at": "2026-12-31T17:50:33.400Z",
   "projects": [
     {
       "account_id": "act_1579613729153862",
@@ -3463,7 +3463,7 @@
           "campaign_id": "120249895684650027",
           "campaign_name": "ОН Проєктування 10.12",
           "spend": 9.96,
-          "impressions": 3887,
+          "impressions": 3888,
           "clicks": 43,
           "leads": 2
         },
@@ -3481,7 +3481,7 @@
           "campaign_id": "120249895684650027",
           "campaign_name": "ОН Проєктування 10.12",
           "spend": 9.99,
-          "impressions": 3885,
+          "impressions": 3886,
           "clicks": 32,
           "leads": 0
         },
@@ -4490,7 +4490,7 @@
         {
           "date": "2026-11-06",
           "campaign_id": "120247250663800292",
-          "campaign_name": "ТГ кана�� хвац",
+          "campaign_name": "ТГ канал хвац",
           "spend": 6.02,
           "impressions": 2455,
           "clicks": 52,
@@ -4724,7 +4724,7 @@
         {
           "date": "2026-12-01",
           "campaign_id": "120247250663800292",
-          "campaign_name": "ТГ ка��ал хвац",
+          "campaign_name": "ТГ канал хвац",
           "spend": 7.18,
           "impressions": 2257,
           "clicks": 30,
@@ -4877,7 +4877,7 @@
         {
           "date": "2026-12-18",
           "campaign_id": "120247250663800292",
-          "campaign_name": "ТГ канал хвац",
+          "campaign_name": "��Г канал хвац",
           "spend": 7.27,
           "impressions": 1829,
           "clicks": 41,
@@ -5612,7 +5612,7 @@
         {
           "date": "2026-11-04",
           "campaign_id": "120251775841440749",
-          "campaign_name": "ТН Майконд Форрма",
+          "campaign_name": "ТН Майконд Ф��ррма",
           "spend": 2.98,
           "impressions": 624,
           "clicks": 7,
@@ -6206,7 +6206,7 @@
         {
           "date": "2026-12-14",
           "campaign_id": "120252331399320749",
-          "campaign_name": "менеджер з продажів нові крео перезапуск – копія",
+          "campaign_name": "менеджер з продажів нові крео перезапуск – к��пія",
           "spend": 18.25,
           "impressions": 3680,
           "clicks": 77,
@@ -6224,7 +6224,7 @@
         {
           "date": "2026-12-15",
           "campaign_id": "120252331399320749",
-          "campaign_name": "менеджер з продажів нові крео пе��езапуск – копія",
+          "campaign_name": "менеджер з продажів нові крео перезапуск – копія",
           "spend": 18.77,
           "impressions": 2783,
           "clicks": 48,
