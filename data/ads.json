@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T03:00:03.361Z",
+  "generated_at": "2027-01-01T10:16:16.726Z",
   "projects": [
     {
       "account_id": "act_1579613729153862",
@@ -3471,8 +3471,8 @@
           "date": "2026-12-31",
           "campaign_id": "120249895684650027",
           "campaign_name": "ОН Проєктування 10.12",
-          "spend": 10.05,
-          "impressions": 4250,
+          "spend": 10.21,
+          "impressions": 4273,
           "clicks": 55,
           "leads": 2
         }
@@ -4598,7 +4598,7 @@
         {
           "date": "2026-11-20",
           "campaign_id": "120247250663800292",
-          "campaign_name": "ТГ канал хв��ц",
+          "campaign_name": "ТГ канал хвац",
           "spend": 7.22,
           "impressions": 2333,
           "clicks": 42,
@@ -4751,7 +4751,7 @@
         {
           "date": "2026-12-07",
           "campaign_id": "120247250663800292",
-          "campaign_name": "��Г канал хвац",
+          "campaign_name": "ТГ канал хвац",
           "spend": 7.78,
           "impressions": 2778,
           "clicks": 47,
@@ -4968,8 +4968,8 @@
           "date": "2026-12-31",
           "campaign_id": "120247250663800292",
           "campaign_name": "ТГ канал хвац",
-          "spend": 7.5,
-          "impressions": 2358,
+          "spend": 7.51,
+          "impressions": 2368,
           "clicks": 50,
           "leads": 4
         }
@@ -5270,7 +5270,7 @@
         {
           "date": "2026-10-12",
           "campaign_id": "120250995433840749",
-          "campaign_name": "БРИГАДИ кон��кати 14.09",
+          "campaign_name": "БРИГАДИ конткати 14.09",
           "spend": 6.31,
           "impressions": 1602,
           "clicks": 22,
@@ -5324,7 +5324,7 @@
         {
           "date": "2026-10-16",
           "campaign_id": "120250995433840749",
-          "campaign_name": "БРИГАДИ ко��ткати 14.09",
+          "campaign_name": "БРИГАДИ конткати 14.09",
           "spend": 4.62,
           "impressions": 1167,
           "clicks": 18,
@@ -5693,7 +5693,7 @@
         {
           "date": "2026-11-16",
           "campaign_id": "120251945894180749",
-          "campaign_name": "Бригади Фор��а 8 питань",
+          "campaign_name": "Бригади Форма 8 питань",
           "spend": 12.18,
           "impressions": 2936,
           "clicks": 32,
@@ -5774,7 +5774,7 @@
         {
           "date": "2026-11-22",
           "campaign_id": "120252047170900749",
-          "campaign_name": "ЛІДИ ТН Форма макс питань КУРОРТИ",
+          "campaign_name": "ЛІДИ ТН Фо��ма макс питань КУРОРТИ",
           "spend": 10.99,
           "impressions": 3969,
           "clicks": 66,
@@ -9802,8 +9802,8 @@
           "date": "2026-12-31",
           "campaign_id": "120254126051200392",
           "campaign_name": "BEZPŁATNE SZKOLENIE W WARSZAWIE 09.12",
-          "spend": 56.15,
-          "impressions": 3034,
+          "spend": 56.65,
+          "impressions": 3070,
           "clicks": 34,
           "leads": 1
         }
