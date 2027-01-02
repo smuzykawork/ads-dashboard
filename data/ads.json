@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T01:25:31.144Z",
+  "generated_at": "2027-01-02T03:20:25.225Z",
   "projects": [
     {
       "account_id": "act_1579613729153862",
@@ -4247,7 +4247,7 @@
         {
           "date": "2026-10-18",
           "campaign_id": "120247250663800292",
-          "campaign_name": "ТГ канал хвац",
+          "campaign_name": "Т�� канал хвац",
           "spend": 7.96,
           "impressions": 2707,
           "clicks": 67,
@@ -4535,7 +4535,7 @@
         {
           "date": "2026-11-15",
           "campaign_id": "120247250663800292",
-          "campaign_name": "ТГ канал хвац",
+          "campaign_name": "ТГ канал хва��",
           "spend": 7.85,
           "impressions": 2020,
           "clicks": 32,
@@ -4742,7 +4742,7 @@
         {
           "date": "2026-12-08",
           "campaign_id": "120247250663800292",
-          "campaign_name": "ТГ канал хвац",
+          "campaign_name": "ТГ канал х��ац",
           "spend": 6.48,
           "impressions": 2618,
           "clicks": 28,
@@ -4940,7 +4940,7 @@
         {
           "date": "2026-12-30",
           "campaign_id": "120247250663800292",
-          "campaign_name": "ТГ кана�� хвац",
+          "campaign_name": "ТГ канал хвац",
           "spend": 6.37,
           "impressions": 2080,
           "clicks": 31,
@@ -4960,7 +4960,7 @@
           "campaign_id": "120247250663800292",
           "campaign_name": "ТГ канал хвац",
           "spend": 7.75,
-          "impressions": 3285,
+          "impressions": 3289,
           "clicks": 44,
           "leads": 4
         }
@@ -4972,9 +4972,15 @@
       "currency": "USD",
       "campaigns": [
         {
+          "id": "120252682311690749",
+          "name": "Підписники FB – рілс Цюрих",
+          "status": "ACTIVE",
+          "objective": "OUTCOME_ENGAGEMENT"
+        },
+        {
           "id": "120252643942000749",
           "name": "Допис: \"Цю ратушу в Цюриху 63 роки гріла холодна річка.\"",
-          "status": "ACTIVE",
+          "status": "PAUSED",
           "objective": "OUTCOME_ENGAGEMENT"
         },
         {
@@ -5594,7 +5600,7 @@
         {
           "date": "2026-11-06",
           "campaign_id": "120251760159240749",
-          "campaign_name": "ТН Майконд",
+          "campaign_name": "ТН М��йконд",
           "spend": 23.83,
           "impressions": 6728,
           "clicks": 112,
@@ -9793,8 +9799,8 @@
           "date": "2027-01-01",
           "campaign_id": "120254126051200392",
           "campaign_name": "BEZPŁATNE SZKOLENIE W WARSZAWIE 09.12",
-          "spend": 63.98,
-          "impressions": 4242,
+          "spend": 64.02,
+          "impressions": 4244,
           "clicks": 52,
           "leads": 2
         }
