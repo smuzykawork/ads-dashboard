@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T07:12:00.560Z",
+  "generated_at": "2027-01-02T08:15:58.012Z",
   "projects": [
     {
       "account_id": "act_1579613729153862",
@@ -3454,7 +3454,7 @@
           "campaign_id": "120249895684650027",
           "campaign_name": "ОН Проєктування 10.12",
           "spend": 10.14,
-          "impressions": 5102,
+          "impressions": 5108,
           "clicks": 54,
           "leads": 4
         }
@@ -4961,7 +4961,7 @@
           "campaign_name": "ТГ канал хвац",
           "spend": 7.75,
           "impressions": 3295,
-          "clicks": 44,
+          "clicks": 45,
           "leads": 4
         }
       ]
@@ -5615,7 +5615,7 @@
         {
           "date": "2026-11-07",
           "campaign_id": "120251760159240749",
-          "campaign_name": "ТН Майконд",
+          "campaign_name": "ТН Май��онд",
           "spend": 37.65,
           "impressions": 8334,
           "clicks": 158,
@@ -5705,7 +5705,7 @@
         {
           "date": "2026-11-18",
           "campaign_id": "120251996476260749",
-          "campaign_name": "ЛІДИ ТН Форма Максим питань",
+          "campaign_name": "ЛІДИ ТН Форма Максим пи��ань",
           "spend": 2.35,
           "impressions": 572,
           "clicks": 14,
@@ -5885,7 +5885,7 @@
         {
           "date": "2026-11-28",
           "campaign_id": "120251996476260749",
-          "campaign_name": "ЛІДИ ТН Форма Мак��им питань",
+          "campaign_name": "ЛІДИ ТН Форма Максим питань",
           "spend": 11.87,
           "impressions": 2658,
           "clicks": 63,
@@ -5939,7 +5939,7 @@
         {
           "date": "2026-12-01",
           "campaign_id": "120251996476260749",
-          "campaign_name": "ЛІДИ ТН Форма Максим питань",
+          "campaign_name": "ЛІ��И ТН Форма Максим питань",
           "spend": 3.89,
           "impressions": 1514,
           "clicks": 38,
@@ -6029,7 +6029,7 @@
         {
           "date": "2026-12-07",
           "campaign_id": "120252302994730749",
-          "campaign_name": "менеджер з продажів нові крео перезапуск",
+          "campaign_name": "менеджер з пр��дажів нові крео перезапуск",
           "spend": 5.93,
           "impressions": 1286,
           "clicks": 40,
@@ -9805,8 +9805,8 @@
           "date": "2027-01-01",
           "campaign_id": "120254126051200392",
           "campaign_name": "BEZPŁATNE SZKOLENIE W WARSZAWIE 09.12",
-          "spend": 64.14,
-          "impressions": 4256,
+          "spend": 64.17,
+          "impressions": 4262,
           "clicks": 52,
           "leads": 2
         }
